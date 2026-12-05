@@ -1,0 +1,4029 @@
+{
+  "slug": "ipoh-penang-2026",
+  "metadata": {
+    "dates_start": "2026-12-20",
+    "dates_end": "2026-12-28",
+    "nights": 8,
+    "origin": "Singapore (SIN)",
+    "destination": "Ipoh → Penang",
+    "country": "Malaysia",
+    "destination_airport": "IPH (arrive) / PEN (depart)",
+    "airline": "AirAsia / Scoot (open-jaw)",
+    "outbound_arrive_local": "Sun 20 Dec — land IPH ~09:40",
+    "return_depart_local": "Mon 28 Dec — depart PEN ~12:00",
+    "stops": [
+      {
+        "name": "Ipoh",
+        "country": "Malaysia",
+        "dates_start": "2026-12-20",
+        "dates_end": "2026-12-23",
+        "nights": 3,
+        "base_hotel_area": "Old Town / Ipoh Garden",
+        "lat": 4.5975,
+        "lon": 101.0785,
+        "notes": "Heritage old town, cave temples, white coffee and bean-sprout chicken."
+      },
+      {
+        "name": "Penang",
+        "country": "Malaysia",
+        "dates_start": "2026-12-23",
+        "dates_end": "2026-12-28",
+        "nights": 5,
+        "base_hotel_area": "George Town (Lebuh Chulia / Armenian Street)",
+        "lat": 5.4141,
+        "lon": 100.339,
+        "notes": "UNESCO core, street food, clan jetties, hill and beaches."
+      }
+    ],
+    "passport": "Denmark + Philippines",
+    "pax": 2,
+    "base_hotel_area": "Ipoh Old Town · George Town",
+    "currency_code": "MYR",
+    "fx_rate_to_sgd": 3.3,
+    "fx_rate_anchor_date": "2026-12-05",
+    "climate_summary": "Wet NE-monsoon season: 24-32C, high humidity, frequent afternoon and evening showers, heaviest in Penang.",
+    "power_plug": "Type G (UK 3-pin), 240V/50Hz — same as Singapore; Denmark Type C/K needs an adapter.",
+    "weather_risk": "high",
+    "tap_water": "Not potable — bottled or filtered only.",
+    "tipping": "Not expected; 10% service charge is common.",
+    "emergency": "999 police / ambulance / fire; 111 medical helpline (Malaysia)."
+  },
+  "visa": {
+    "rule": "Denmark: visa-free 90 days. Philippines: visa-free 30 days (ASEAN social visit pass). Passport valid 6+ months; onward ticket may be requested.",
+    "days_allowed": 30,
+    "e_visa_required": false,
+    "passport_validity_required_until": "2027-06-28",
+    "onward_ticket_required": true,
+    "source": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/"
+  },
+  "places": [
+    {
+      "key": "ipoh_old_town",
+      "name": "Ipoh Old Town",
+      "category": "iconic",
+      "area": "Old Town",
+      "stop": "Ipoh",
+      "wiki_title": "Ipoh",
+      "lat": 4.5964,
+      "lon": 101.0785,
+      "distance_km_from_base": 0.2,
+      "travel_min_from_base": 3,
+      "description": "Colonial-era grid of shophouses, kopitiams and murals between the Kinta River and the railway line. Best explored on foot in the early morning or after 5pm.",
+      "price_local": 0,
+      "price_label": "Free",
+      "when": "Day 1 afternoon",
+      "indoor": false,
+      "duration": "2-3hr",
+      "opening_hours": "24h",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Ipoh+Old+Town"
+        },
+        {
+          "label": "Tourism Perak",
+          "url": "https://www.peraktourism.com.my/"
+        }
+      ],
+      "image_path": "D:\\AI-Development\\Vacation-Itinerary-Builder\\trips\\ipoh-penang-2026\\images\\ipoh_old_town.jpg"
+    },
+    {
+      "key": "concubine_lane",
+      "name": "Concubine Lane (Lorong Panglima)",
+      "category": "iconic",
+      "area": "Old Town",
+      "stop": "Ipoh",
+      "wiki_title": "Concubine_Lane",
+      "lat": 4.5956,
+      "lon": 101.0787,
+      "distance_km_from_base": 0.1,
+      "travel_min_from_base": 2,
+      "description": "Narrow heritage lane packed with small shops, cafes and photo spots. Busiest late morning; go before 9am for clean shots.",
+      "price_local": 0,
+      "price_label": "Free",
+      "when": "Day 1 afternoon",
+      "indoor": false,
+      "duration": "45min",
+      "opening_hours": "Shops ~10:00-18:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Concubine+Lane+Ipoh"
+        }
+      ]
+    },
+    {
+      "key": "ipoh_railway_station",
+      "name": "Ipoh Railway Station & Birch Clock Tower",
+      "category": "iconic",
+      "area": "Old Town",
+      "stop": "Ipoh",
+      "wiki_title": "Ipoh_railway_station",
+      "lat": 4.5975,
+      "lon": 101.0775,
+      "distance_km_from_base": 0.3,
+      "travel_min_from_base": 4,
+      "description": "White neo-Mughal station nicknamed the 'Taj Mahal of Ipoh', with the Birch Memorial Clock Tower a short walk away.",
+      "price_local": 0,
+      "price_label": "Free",
+      "when": "Day 1 late afternoon",
+      "indoor": false,
+      "duration": "30min",
+      "opening_hours": "Exterior 24h",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ipoh_railway_station"
+        }
+      ],
+      "image_path": "D:\\AI-Development\\Vacation-Itinerary-Builder\\trips\\ipoh-penang-2026\\images\\ipoh_railway_station.jpg"
+    },
+    {
+      "key": "kek_lok_tong",
+      "name": "Kek Lok Tong Cave Temple",
+      "category": "iconic",
+      "area": "Gunung Rapat",
+      "stop": "Ipoh",
+      "wiki_title": "Kek_Lok_Tong",
+      "lat": 4.6339,
+      "lon": 101.126,
+      "distance_km_from_base": 10.5,
+      "travel_min_from_base": 20,
+      "description": "Limestone cave temple opening onto a landscaped garden with a lake and cliffs. Cool inside; free entry, donation welcome.",
+      "price_local": 0,
+      "price_label": "Free",
+      "when": "Day 2 morning",
+      "indoor": true,
+      "duration": "1hr",
+      "opening_hours": "07:00-18:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Kek+Lok+Tong+Ipoh"
+        }
+      ]
+    },
+    {
+      "key": "sam_poh_tong",
+      "name": "Sam Poh Tong Temple",
+      "category": "iconic",
+      "area": "Gunung Rapat",
+      "stop": "Ipoh",
+      "wiki_title": "Sam_Poh_Tong",
+      "lat": 4.6333,
+      "lon": 101.1333,
+      "distance_km_from_base": 11.5,
+      "travel_min_from_base": 22,
+      "description": "One of Malaysia's largest cave temples, with a turtle pond and a steep climb through the cave to a hilltop shrine.",
+      "price_local": 0,
+      "price_label": "Free",
+      "when": "Day 2 late morning",
+      "indoor": true,
+      "duration": "45min",
+      "opening_hours": "07:00-17:30",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sam_Poh_Tong"
+        }
+      ],
+      "image_path": "D:\\AI-Development\\Vacation-Itinerary-Builder\\trips\\ipoh-penang-2026\\images\\sam_poh_tong.jpg"
+    },
+    {
+      "key": "kellies_castle",
+      "name": "Kellie's Castle",
+      "category": "iconic",
+      "area": "Batu Gajah",
+      "stop": "Ipoh",
+      "wiki_title": "Kellie's_Castle",
+      "lat": 4.4747,
+      "lon": 101.091,
+      "distance_km_from_base": 26.0,
+      "travel_min_from_base": 35,
+      "description": "Unfinished Scottish-Moorish mansion begun in 1910 by rubber planter William Kellie Smith. Rooftop views and a small museum; go early to beat the heat.",
+      "price_local": 10,
+      "price_label": "RM10",
+      "when": "Day 3 morning",
+      "indoor": true,
+      "duration": "1.5hr",
+      "opening_hours": "09:00-17:00",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kellie%27s_Castle"
+        }
+      ],
+      "image_path": "D:\\AI-Development\\Vacation-Itinerary-Builder\\trips\\ipoh-penang-2026\\images\\kellies_castle.jpg"
+    },
+    {
+      "key": "han_chin_pet_soo",
+      "name": "Han Chin Pet Soo (Hakka Miner's Mansion)",
+      "category": "hidden_gem",
+      "area": "Old Town",
+      "stop": "Ipoh",
+      "wiki_title": "Han_Chin_Pet_Soo",
+      "lat": 4.5957,
+      "lon": 101.0775,
+      "distance_km_from_base": 0.1,
+      "travel_min_from_base": 2,
+      "description": "Restored Hakka tin-miners' association turned museum. Small-group guided tours only; book ahead online, closed Mondays.",
+      "price_local": 0,
+      "price_label": "Free (donation)",
+      "when": "Day 3 afternoon",
+      "indoor": true,
+      "duration": "1hr",
+      "opening_hours": "09:30-15:30, closed Mon",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Han+Chin+Pet+Soo+Ipoh"
+        }
+      ],
+      "image_path": "D:\\AI-Development\\Vacation-Itinerary-Builder\\trips\\ipoh-penang-2026\\images\\han_chin_pet_soo.jpg"
+    },
+    {
+      "key": "lost_world_tambun",
+      "name": "Lost World of Tambun",
+      "category": "hidden_gem",
+      "area": "Tambun",
+      "stop": "Ipoh",
+      "wiki_title": "Lost_World_of_Tambun",
+      "lat": 4.625,
+      "lon": 101.15,
+      "distance_km_from_base": 14.0,
+      "travel_min_from_base": 25,
+      "description": "Theme park with water slides, a petting zoo and natural hot springs. The hot-spring pools are the reason to come in the rainy season.",
+      "price_local": 95,
+      "price_label": "RM95-115",
+      "when": "Day 2 afternoon",
+      "indoor": false,
+      "duration": "3-4hr",
+      "opening_hours": "10:00-18:00 (closed Tue)",
+      "links": [
+        {
+          "label": "Official site",
+          "url": "https://www.sunwaylostworldoftambun.com/"
+        }
+      ],
+      "image_path": "D:\\AI-Development\\Vacation-Itinerary-Builder\\trips\\ipoh-penang-2026\\images\\lost_world_tambun.jpg"
+    },
+    {
+      "key": "little_india_ipoh",
+      "name": "Little India Ipoh",
+      "category": "hidden_gem",
+      "area": "Old Town",
+      "stop": "Ipoh",
+      "wiki_title": "",
+      "alt_search_query": "Little India Ipoh",
+      "lat": 4.594,
+      "lon": 101.081,
+      "distance_km_from_base": 0.4,
+      "travel_min_from_base": 5,
+      "description": "A short stretch of banana-leaf restaurants, spice shops and textile stores behind the old town. Good for a cheap thali lunch.",
+      "price_local": 15,
+      "price_label": "RM10-20",
+      "when": "Day 3 lunch",
+      "indoor": true,
+      "duration": "1hr",
+      "opening_hours": "Shops 09:00-21:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Little+India+Ipoh"
+        }
+      ],
+      "image_path": "D:\\AI-Development\\Vacation-Itinerary-Builder\\trips\\ipoh-penang-2026\\images\\little_india_ipoh.jpg"
+    },
+    {
+      "key": "ipoh_parade",
+      "name": "Ipoh Parade Mall",
+      "category": "indoor_backup",
+      "area": "Ipoh Garden",
+      "stop": "Ipoh",
+      "wiki_title": "",
+      "alt_search_query": "Ipoh Parade mall",
+      "lat": 4.599,
+      "lon": 101.09,
+      "distance_km_from_base": 1.2,
+      "travel_min_from_base": 6,
+      "description": "Air-conditioned mall with cinema, supermarkets and chain restaurants — the default rain refuge in Ipoh.",
+      "price_local": 0,
+      "price_label": "Free entry",
+      "when": "Rain backup",
+      "indoor": true,
+      "duration": "1-2hr",
+      "opening_hours": "10:00-22:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Ipoh+Parade"
+        }
+      ]
+    },
+    {
+      "key": "lou_wong_chicken",
+      "name": "Lou Wong Bean Sprout Chicken",
+      "category": "food",
+      "area": "Old Town",
+      "stop": "Ipoh",
+      "wiki_title": "",
+      "alt_search_query": "Lou Wong Bean Sprout Chicken Ipoh",
+      "lat": 4.593,
+      "lon": 101.083,
+      "distance_km_from_base": 0.5,
+      "travel_min_from_base": 6,
+      "description": "Ipoh's best-known bean-sprout chicken shop. Order poached chicken, a plate of fat local sprouts and hor fun. Expect a queue at lunch.",
+      "price_local": 22,
+      "price_label": "RM18-28/pax",
+      "when": "Day 1 lunch",
+      "indoor": true,
+      "duration": "45min",
+      "opening_hours": "10:30-21:30",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Lou+Wong+Bean+Sprout+Chicken+Ipoh"
+        }
+      ]
+    },
+    {
+      "key": "sin_yoon_loong",
+      "name": "Sin Yoon Loong White Coffee",
+      "category": "food",
+      "area": "Old Town",
+      "stop": "Ipoh",
+      "wiki_title": "",
+      "alt_search_query": "Sin Yoon Loong white coffee Ipoh",
+      "lat": 4.5833,
+      "lon": 101.0833,
+      "distance_km_from_base": 1.4,
+      "travel_min_from_base": 7,
+      "description": "Old-school kopitiam credited with popularising Ipoh white coffee. Order the iced white coffee and kaya toast.",
+      "price_local": 8,
+      "price_label": "RM5-12",
+      "when": "Day 1 late afternoon",
+      "indoor": true,
+      "duration": "30min",
+      "opening_hours": "05:30-18:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Sin+Yoon+Loong+Ipoh"
+        }
+      ]
+    },
+    {
+      "key": "aun_kheng_lim",
+      "name": "Aun Kheng Lim Salt-Baked Chicken",
+      "category": "food",
+      "area": "Old Town",
+      "stop": "Ipoh",
+      "wiki_title": "",
+      "alt_search_query": "Aun Kheng Lim salt baked chicken Ipoh",
+      "lat": 4.6,
+      "lon": 101.08,
+      "distance_km_from_base": 0.6,
+      "travel_min_from_base": 6,
+      "description": "Takeaway salt-baked chicken wrapped in paper. Call ahead or arrive before 6pm; it sells out most evenings.",
+      "price_local": 38,
+      "price_label": "RM35-45/bird",
+      "when": "Day 3 dinner",
+      "indoor": false,
+      "duration": "15min",
+      "opening_hours": "10:00-19:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Aun+Kheng+Lim+Ipoh"
+        }
+      ]
+    },
+    {
+      "key": "foh_san_dim_sum",
+      "name": "Foh San Dim Sum",
+      "category": "food",
+      "area": "Old Town",
+      "stop": "Ipoh",
+      "wiki_title": "",
+      "alt_search_query": "Foh San Dim Sum Ipoh",
+      "lat": 4.596,
+      "lon": 101.08,
+      "distance_km_from_base": 0.3,
+      "travel_min_from_base": 4,
+      "description": "Large dim-sum hall with trolleys and a huge menu. Go before 9am on weekends to avoid the queue.",
+      "price_local": 25,
+      "price_label": "RM20-35/pax",
+      "when": "Day 2 breakfast",
+      "indoor": true,
+      "duration": "1hr",
+      "opening_hours": "06:30-14:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Foh+San+Dim+Sum+Ipoh"
+        }
+      ]
+    },
+    {
+      "key": "chang_jiang_white_coffee",
+      "name": "Chang Jiang White Coffee",
+      "category": "food",
+      "area": "Pasir Puteh",
+      "stop": "Ipoh",
+      "wiki_title": "",
+      "alt_search_query": "Chang Jiang White Coffee Ipoh",
+      "lat": 4.6333,
+      "lon": 101.1167,
+      "distance_km_from_base": 7.5,
+      "travel_min_from_base": 15,
+      "description": "Roastery-cafe serving Ipoh white coffee and simple noodles. A useful lunch stop between the cave temples and Tambun.",
+      "price_local": 14,
+      "price_label": "RM10-18",
+      "when": "Day 2 lunch",
+      "indoor": true,
+      "duration": "45min",
+      "opening_hours": "08:30-18:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Chang+Jiang+White+Coffee+Ipoh"
+        }
+      ]
+    },
+    {
+      "key": "george_town_heritage",
+      "name": "George Town UNESCO Heritage Core",
+      "category": "iconic",
+      "area": "George Town",
+      "stop": "Penang",
+      "wiki_title": "George_Town,_Penang",
+      "lat": 5.4141,
+      "lon": 100.339,
+      "distance_km_from_base": 0.1,
+      "travel_min_from_base": 2,
+      "description": "Grid of Straits-Chinese shophouses, temples and clan houses. Walk Lebuh Armenian, Lebuh Chulia, Lebuh Cannon and Lebuh Aceh.",
+      "price_local": 0,
+      "price_label": "Free",
+      "when": "Day 4-8",
+      "indoor": false,
+      "duration": "Half day",
+      "opening_hours": "24h",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Town,_Penang"
+        }
+      ]
+    },
+    {
+      "key": "armenian_street_art",
+      "name": "Armenian Street Street Art",
+      "category": "iconic",
+      "area": "George Town",
+      "stop": "Penang",
+      "wiki_title": "Armenian_Street,_George_Town",
+      "lat": 5.4146,
+      "lon": 100.337,
+      "distance_km_from_base": 0.3,
+      "travel_min_from_base": 4,
+      "description": "Ernest Zacharevic's 'Kids on a Bicycle' mural and the surrounding lanes. Early morning is the only time without a queue.",
+      "price_local": 0,
+      "price_label": "Free",
+      "when": "Day 4 afternoon",
+      "indoor": false,
+      "duration": "45min",
+      "opening_hours": "24h",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Armenian+Street+Art+Penang"
+        }
+      ]
+    },
+    {
+      "key": "chew_jetty",
+      "name": "Chew Jetty",
+      "category": "iconic",
+      "area": "Weld Quay",
+      "stop": "Penang",
+      "wiki_title": "Chew_Jetty",
+      "lat": 5.4125,
+      "lon": 100.3395,
+      "distance_km_from_base": 0.7,
+      "travel_min_from_base": 8,
+      "description": "A working clan jetty on stilts with wooden houses, small shops and views back to the mainland. Respect residents; it is a living village.",
+      "price_local": 0,
+      "price_label": "Free",
+      "when": "Day 4 late afternoon",
+      "indoor": false,
+      "duration": "45min",
+      "opening_hours": "09:00-18:00",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chew_Jetty"
+        }
+      ]
+    },
+    {
+      "key": "khoo_kongsi",
+      "name": "Khoo Kongsi Clan House",
+      "category": "iconic",
+      "area": "Cannon Square",
+      "stop": "Penang",
+      "wiki_title": "Khoo_Kongsi",
+      "lat": 5.4142,
+      "lon": 100.337,
+      "distance_km_from_base": 0.4,
+      "travel_min_from_base": 5,
+      "description": "Ornate Hokkien clan temple with a granite courtyard, carved columns and a small museum. One of the finest examples of Straits Chinese architecture.",
+      "price_local": 10,
+      "price_label": "RM10",
+      "when": "Day 5 morning",
+      "indoor": true,
+      "duration": "1hr",
+      "opening_hours": "09:00-17:00",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khoo_Kongsi"
+        }
+      ],
+      "image_path": "D:\\AI-Development\\Vacation-Itinerary-Builder\\trips\\ipoh-penang-2026\\images\\khoo_kongsi.jpg"
+    },
+    {
+      "key": "pinang_peranakan_mansion",
+      "name": "Pinang Peranakan Mansion",
+      "category": "iconic",
+      "area": "Church Street",
+      "stop": "Penang",
+      "wiki_title": "Pinang_Peranakan_Mansion",
+      "lat": 5.419,
+      "lon": 100.3345,
+      "distance_km_from_base": 0.6,
+      "travel_min_from_base": 7,
+      "description": "Green-hued Baba Nyonya mansion packed with antiques, jewellery and a reconstructed opium den. Allow an hour.",
+      "price_local": 25,
+      "price_label": "RM25",
+      "when": "Day 5 late morning",
+      "indoor": true,
+      "duration": "1hr",
+      "opening_hours": "09:30-17:00",
+      "links": [
+        {
+          "label": "Official site",
+          "url": "https://www.pinangperanakanmansion.com.my/"
+        }
+      ]
+    },
+    {
+      "key": "cheong_fatt_tze_blue_mansion",
+      "name": "Cheong Fatt Tze — The Blue Mansion",
+      "category": "iconic",
+      "area": "Lebuh Leith",
+      "stop": "Penang",
+      "wiki_title": "Cheong_Fatt_Tze_Mansion",
+      "lat": 5.421,
+      "lon": 100.335,
+      "distance_km_from_base": 0.8,
+      "travel_min_from_base": 9,
+      "description": "Indigo-walled courtyard mansion restored to its 19th-century state. Guided tours only; book the 11:00 or 14:00 slot.",
+      "price_local": 25,
+      "price_label": "RM25",
+      "when": "Day 5 afternoon",
+      "indoor": true,
+      "duration": "1hr",
+      "opening_hours": "Tours 11:00 & 14:00",
+      "links": [
+        {
+          "label": "Official site",
+          "url": "https://www.cheongfatttzemansion.com/"
+        }
+      ],
+      "image_path": "D:\\AI-Development\\Vacation-Itinerary-Builder\\trips\\ipoh-penang-2026\\images\\cheong_fatt_tze_blue_mansion.jpg"
+    },
+    {
+      "key": "kek_lok_si",
+      "name": "Kek Lok Si Temple",
+      "category": "iconic",
+      "area": "Ayer Itam",
+      "stop": "Penang",
+      "wiki_title": "Kek_Lok_Si",
+      "lat": 5.399,
+      "lon": 100.273,
+      "distance_km_from_base": 8.0,
+      "travel_min_from_base": 20,
+      "description": "Hilltop Buddhist temple complex with a seven-storey pagoda, bronze Guanyin statue and a funicular. Free entry; small fees for the pagoda and funicular.",
+      "price_local": 8,
+      "price_label": "Free / RM2-8 extras",
+      "when": "Day 6 late morning",
+      "indoor": true,
+      "duration": "1.5hr",
+      "opening_hours": "08:00-17:30",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kek_Lok_Si"
+        }
+      ]
+    },
+    {
+      "key": "penang_hill",
+      "name": "Penang Hill (Bukit Bendera)",
+      "category": "iconic",
+      "area": "Ayer Itam",
+      "stop": "Penang",
+      "wiki_title": "Penang_Hill",
+      "lat": 5.4167,
+      "lon": 100.2667,
+      "distance_km_from_base": 6.0,
+      "travel_min_from_base": 18,
+      "description": "Funicular railway to a cool hilltop with colonial bungalows and views over George Town. Go at opening; clouds and rain close in by midday in December.",
+      "price_local": 30,
+      "price_label": "RM30 return (foreigner)",
+      "when": "Day 6 morning",
+      "indoor": false,
+      "duration": "2-3hr",
+      "opening_hours": "06:30-23:00",
+      "links": [
+        {
+          "label": "Official site",
+          "url": "https://www.penanghill.gov.my/"
+        }
+      ]
+    },
+    {
+      "key": "batu_ferringhi",
+      "name": "Batu Ferringhi Beach",
+      "category": "hidden_gem",
+      "area": "Batu Ferringhi",
+      "stop": "Penang",
+      "wiki_title": "Batu_Ferringhi",
+      "lat": 5.468,
+      "lon": 100.245,
+      "distance_km_from_base": 12.0,
+      "travel_min_from_base": 25,
+      "description": "Long sandy beach with water sports, beach bars and the night market. December surf can be rough; swim only where lifeguards are present.",
+      "price_local": 0,
+      "price_label": "Free",
+      "when": "Day 7 morning",
+      "indoor": false,
+      "duration": "2hr",
+      "opening_hours": "24h",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Batu_Ferringhi"
+        }
+      ]
+    },
+    {
+      "key": "entopia",
+      "name": "Entopia Butterfly Farm",
+      "category": "hidden_gem",
+      "area": "Teluk Bahang",
+      "stop": "Penang",
+      "wiki_title": "Entopia",
+      "lat": 5.446,
+      "lon": 100.233,
+      "distance_km_from_base": 14.0,
+      "travel_min_from_base": 28,
+      "description": "Indoor-outdoor butterfly sanctuary with a cave section and discovery centre — a reliable wet-weather option on the north coast.",
+      "price_local": 60,
+      "price_label": "RM60",
+      "when": "Day 7 late morning",
+      "indoor": true,
+      "duration": "2hr",
+      "opening_hours": "09:00-18:00",
+      "links": [
+        {
+          "label": "Official site",
+          "url": "https://entopia.com/"
+        }
+      ]
+    },
+    {
+      "key": "tropical_spice_garden",
+      "name": "Tropical Spice Garden",
+      "category": "hidden_gem",
+      "area": "Teluk Bahang",
+      "stop": "Penang",
+      "wiki_title": "Tropical_Spice_Garden",
+      "lat": 5.45,
+      "lon": 100.235,
+      "distance_km_from_base": 14.5,
+      "travel_min_from_base": 30,
+      "description": "Shaded garden of spices, palms and ferns with a cafe. Guided tours explain the spice trade; bring insect repellent.",
+      "price_local": 30,
+      "price_label": "RM30",
+      "when": "Day 7 afternoon",
+      "indoor": false,
+      "duration": "1.5hr",
+      "opening_hours": "09:00-18:00",
+      "links": [
+        {
+          "label": "Official site",
+          "url": "https://tropicalspicegarden.com/"
+        }
+      ]
+    },
+    {
+      "key": "penang_state_museum",
+      "name": "Penang State Museum",
+      "category": "indoor_backup",
+      "area": "Farquhar Street",
+      "stop": "Penang",
+      "wiki_title": "Penang_State_Museum",
+      "lat": 5.4195,
+      "lon": 100.336,
+      "distance_km_from_base": 0.5,
+      "travel_min_from_base": 6,
+      "description": "Regional history museum in a former school building. Compact, air-conditioned and useful when the afternoon storm hits.",
+      "price_local": 5,
+      "price_label": "RM5",
+      "when": "Rain backup",
+      "indoor": true,
+      "duration": "1hr",
+      "opening_hours": "09:00-17:00, closed Mon",
+      "links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Penang_State_Museum"
+        }
+      ]
+    },
+    {
+      "key": "camera_museum",
+      "name": "Penang Camera Museum",
+      "category": "indoor_backup",
+      "area": "Lebuh Muntri",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Penang Camera Museum",
+      "lat": 5.42,
+      "lon": 100.335,
+      "distance_km_from_base": 0.7,
+      "travel_min_from_base": 8,
+      "description": "Small quirky museum of cameras and photography, with a cafe. Good 45-minute rain stop near the heritage core.",
+      "price_local": 30,
+      "price_label": "RM30",
+      "when": "Rain backup",
+      "indoor": true,
+      "duration": "45min",
+      "opening_hours": "09:00-18:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Penang+Camera+Museum"
+        }
+      ]
+    },
+    {
+      "key": "line_clear_nasi_kandar",
+      "name": "Line Clear Nasi Kandar",
+      "category": "food",
+      "area": "Penang Road",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Line Clear Nasi Kandar Penang",
+      "lat": 5.416,
+      "lon": 100.33,
+      "distance_km_from_base": 0.4,
+      "travel_min_from_base": 5,
+      "description": "Legendary back-alley nasi kandar. Point at curries, get a mountain of rice and fried chicken; queue moves fast.",
+      "price_local": 15,
+      "price_label": "RM12-20/pax",
+      "when": "Day 4 lunch",
+      "indoor": true,
+      "duration": "40min",
+      "opening_hours": "07:00-21:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Line+Clear+Nasi+Kandar+Penang"
+        }
+      ]
+    },
+    {
+      "key": "penang_road_chendul",
+      "name": "Penang Road Famous Teochew Chendul",
+      "category": "food",
+      "area": "Penang Road",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Penang Road Famous Teochew Chendul",
+      "lat": 5.416,
+      "lon": 100.33,
+      "distance_km_from_base": 0.4,
+      "travel_min_from_base": 5,
+      "description": "The original Penang chendul stall. Gula melaka, green jelly and coconut milk in a plastic bowl — eat it standing.",
+      "price_local": 5,
+      "price_label": "RM4-6",
+      "when": "Day 4 afternoon",
+      "indoor": false,
+      "duration": "15min",
+      "opening_hours": "10:00-18:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Penang+Road+Famous+Chendul"
+        }
+      ]
+    },
+    {
+      "key": "new_lane_hawker",
+      "name": "New Lane Hawker Centre",
+      "category": "food",
+      "area": "New Lane",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "New Lane Hawker Centre Penang",
+      "lat": 5.415,
+      "lon": 100.328,
+      "distance_km_from_base": 0.9,
+      "travel_min_from_base": 10,
+      "description": "Evening hawker street with char kway teow, oyster omelette, satay and more. Bring tissues for the benches and order from several stalls.",
+      "price_local": 20,
+      "price_label": "RM15-25/pax",
+      "when": "Day 4 dinner",
+      "indoor": false,
+      "duration": "1.5hr",
+      "opening_hours": "17:00-23:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/New+Lane+Hawker+Centre+Penang"
+        }
+      ]
+    },
+    {
+      "key": "hameediyah",
+      "name": "Hameediyah Restaurant",
+      "category": "food",
+      "area": "Lebuh Campbell",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Hameediyah Restaurant Penang",
+      "lat": 5.418,
+      "lon": 100.331,
+      "distance_km_from_base": 0.5,
+      "travel_min_from_base": 6,
+      "description": "Old-school Malay-Indian restaurant known for murtabak and nasi kandar. Order the mutton murtabak to share.",
+      "price_local": 18,
+      "price_label": "RM15-25/pax",
+      "when": "Day 5 lunch",
+      "indoor": true,
+      "duration": "45min",
+      "opening_hours": "08:00-22:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Hameediyah+Restaurant+Penang"
+        }
+      ]
+    },
+    {
+      "key": "air_itam_laksa",
+      "name": "Air Itam Asam Laksa",
+      "category": "food",
+      "area": "Ayer Itam",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Air Itam Asam Laksa Penang",
+      "lat": 5.401,
+      "lon": 100.279,
+      "distance_km_from_base": 7.0,
+      "travel_min_from_base": 18,
+      "description": "The benchmark Penang asam laksa: sour fish broth, pineapple, mint and thick rice noodles. Cash only, eat at the market tables.",
+      "price_local": 8,
+      "price_label": "RM7-10",
+      "when": "Day 6 lunch",
+      "indoor": false,
+      "duration": "30min",
+      "opening_hours": "10:30-19:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Air+Itam+Asam+Laksa"
+        }
+      ]
+    },
+    {
+      "key": "siam_road_char_koay_teow",
+      "name": "Siam Road Char Koay Teow",
+      "category": "food",
+      "area": "Siam Road",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Siam Road Char Koay Teow Penang",
+      "lat": 5.412,
+      "lon": 100.326,
+      "distance_km_from_base": 1.2,
+      "travel_min_from_base": 12,
+      "description": "Wok-hei char kway teow cooked over charcoal. Expect a 30-60 minute queue; go right at opening.",
+      "price_local": 10,
+      "price_label": "RM8-12",
+      "when": "Day 8 lunch",
+      "indoor": false,
+      "duration": "45min",
+      "opening_hours": "11:00-18:00, closed Sun-Mon",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Siam+Road+Char+Koay+Teow"
+        }
+      ]
+    },
+    {
+      "key": "gurney_drive",
+      "name": "Gurney Drive Hawker Centre",
+      "category": "nightlife",
+      "area": "Gurney Drive",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Gurney Drive Hawker Centre Penang",
+      "lat": 5.438,
+      "lon": 100.31,
+      "distance_km_from_base": 2.6,
+      "travel_min_from_base": 12,
+      "description": "Seafront hawker centre with dozens of stalls and sunset views. Tourist-heavy but convenient and open late.",
+      "price_local": 25,
+      "price_label": "RM20-35/pax",
+      "when": "Day 5 dinner",
+      "indoor": false,
+      "duration": "1.5hr",
+      "opening_hours": "17:00-00:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Gurney+Drive+Hawker+Centre"
+        }
+      ]
+    },
+    {
+      "key": "chulia_street",
+      "name": "Chulia Street Night Scene",
+      "category": "nightlife",
+      "area": "Lebuh Chulia",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Chulia Street Penang night",
+      "lat": 5.4165,
+      "lon": 100.334,
+      "distance_km_from_base": 0.3,
+      "travel_min_from_base": 4,
+      "description": "Backpacker strip of bars, cafes and late-night hawker stalls. Lively without being a club district.",
+      "price_local": 20,
+      "price_label": "RM15-30",
+      "when": "Day 4 night",
+      "indoor": false,
+      "duration": "1-2hr",
+      "opening_hours": "17:00-01:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Chulia+Street+Penang"
+        }
+      ]
+    },
+    {
+      "key": "love_lane",
+      "name": "Love Lane",
+      "category": "nightlife",
+      "area": "Love Lane",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Love Lane Penang bars",
+      "lat": 5.4185,
+      "lon": 100.335,
+      "distance_km_from_base": 0.5,
+      "travel_min_from_base": 6,
+      "description": "Short lane of heritage bars and guesthouses. Good for a quiet beer after dinner; most places close by midnight.",
+      "price_local": 22,
+      "price_label": "RM18-30",
+      "when": "Day 8 night",
+      "indoor": false,
+      "duration": "1-2hr",
+      "opening_hours": "17:00-00:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Love+Lane+Penang"
+        }
+      ]
+    },
+    {
+      "key": "batu_ferringhi_night_market",
+      "name": "Batu Ferringhi Night Market",
+      "category": "food",
+      "area": "Batu Ferringhi",
+      "stop": "Penang",
+      "wiki_title": "",
+      "alt_search_query": "Batu Ferringhi Night Market Penang",
+      "lat": 5.4685,
+      "lon": 100.2455,
+      "distance_km_from_base": 12.0,
+      "travel_min_from_base": 25,
+      "description": "Roadside night market with satay, grilled seafood, souvenirs and cheap beachwear. Cash only; bargain politely.",
+      "price_local": 25,
+      "price_label": "RM20-35/pax",
+      "when": "Day 7 dinner",
+      "indoor": false,
+      "duration": "1.5hr",
+      "opening_hours": "17:00-23:00",
+      "links": [
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/Batu+Ferringhi+Night+Market"
+        }
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Bedrock Hotel Ipoh",
+      "stop": "Ipoh",
+      "tier": "Mid",
+      "rating": "4.5★",
+      "sgd_low": 95,
+      "sgd_high": 130,
+      "notes": "Boutique rooms in a restored shophouse, 5min walk to Concubine Lane.",
+      "links": [
+        {
+          "label": "Booking.com",
+          "url": "https://www.booking.com/"
+        }
+      ]
+    },
+    {
+      "name": "M Boutique Hotel",
+      "stop": "Ipoh",
+      "tier": "Mid",
+      "rating": "4.2★",
+      "sgd_low": 70,
+      "sgd_high": 100,
+      "notes": "Industrial-chic rooms near Old Town; good value, small pool.",
+      "links": [
+        {
+          "label": "Booking.com",
+          "url": "https://www.booking.com/"
+        }
+      ]
+    },
+    {
+      "name": "WEIL Hotel Ipoh",
+      "stop": "Ipoh",
+      "tier": "Luxury",
+      "rating": "4.5★",
+      "sgd_low": 130,
+      "sgd_high": 190,
+      "notes": "Rooftop infinity pool and gym connected to Ipoh Parade mall.",
+      "links": [
+        {
+          "label": "Booking.com",
+          "url": "https://www.booking.com/"
+        }
+      ]
+    },
+    {
+      "name": "The Banjaran Hotsprings Retreat",
+      "stop": "Ipoh",
+      "tier": "Resort",
+      "rating": "4.8★",
+      "sgd_low": 400,
+      "sgd_high": 650,
+      "notes": "Private hot-spring villas in limestone hills at Tambun; splurge option.",
+      "links": [
+        {
+          "label": "Booking.com",
+          "url": "https://www.booking.com/"
+        }
+      ]
+    },
+    {
+      "name": "Areca Hotel Penang",
+      "stop": "Penang",
+      "tier": "Mid",
+      "rating": "4.4★",
+      "sgd_low": 90,
+      "sgd_high": 130,
+      "notes": "Heritage building on Lebuh Chulia, walkable to the entire core.",
+      "links": [
+        {
+          "label": "Booking.com",
+          "url": "https://www.booking.com/"
+        }
+      ]
+    },
+    {
+      "name": "Hotel Jen Penang",
+      "stop": "Penang",
+      "tier": "Mid",
+      "rating": "4.3★",
+      "sgd_low": 110,
+      "sgd_high": 160,
+      "notes": "Reliable international hotel on Magazine Road with pool and gym.",
+      "links": [
+        {
+          "label": "Booking.com",
+          "url": "https://www.booking.com/"
+        }
+      ]
+    },
+    {
+      "name": "The Edison George Town",
+      "stop": "Penang",
+      "tier": "Luxury",
+      "rating": "4.6★",
+      "sgd_low": 180,
+      "sgd_high": 260,
+      "notes": "Restored 1906 mansion, courtyard pool, excellent breakfast.",
+      "links": [
+        {
+          "label": "Booking.com",
+          "url": "https://www.booking.com/"
+        }
+      ]
+    },
+    {
+      "name": "Seven Terraces",
+      "stop": "Penang",
+      "tier": "Luxury",
+      "rating": "4.7★",
+      "sgd_low": 250,
+      "sgd_high": 380,
+      "notes": "Peranakan-inspired suites off Stewart Lane; romantic splurge.",
+      "links": [
+        {
+          "label": "Booking.com",
+          "url": "https://www.booking.com/"
+        }
+      ]
+    },
+    {
+      "name": "Chulia Mansion",
+      "stop": "Penang",
+      "tier": "Budget",
+      "rating": "4.0★",
+      "sgd_low": 55,
+      "sgd_high": 80,
+      "notes": "Clean budget rooms on Chulia Street with rooftop bar.",
+      "links": [
+        {
+          "label": "Booking.com",
+          "url": "https://www.booking.com/"
+        }
+      ]
+    }
+  ],
+  "itinerary": {
+    "v1_standard": [
+      {
+        "day_label": "Day 1 — Sun 20 Dec: Arrive Ipoh, Old Town",
+        "stop": "Ipoh",
+        "rows": [
+          {
+            "time": "07:00",
+            "activity": "Changi T1 check-in, flight SIN→IPH",
+            "route": "Singapore → Ipoh",
+            "km": null,
+            "min": 65,
+            "cost_local": null,
+            "sgd": null,
+            "notes": "Book open-jaw: into IPH, out of PEN",
+            "place_key": null
+          },
+          {
+            "time": "09:40",
+            "activity": "Land IPH; immigration + bags",
+            "route": "IPH arrival",
+            "km": null,
+            "min": 30,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Denmark 90d / PH 30d visa-free",
+            "place_key": null
+          },
+          {
+            "time": "10:30",
+            "activity": "Grab to Old Town hotel",
+            "route": "IPH → Old Town",
+            "km": 6.0,
+            "min": 15,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "Grab ~RM25-35",
+            "place_key": null
+          },
+          {
+            "time": "11:15",
+            "activity": "Hotel check-in / drop bags",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Early check-in request",
+            "place_key": null
+          },
+          {
+            "time": "12:00",
+            "activity": "Lunch — Lou Wong bean-sprout chicken",
+            "route": "Hotel → Lou Wong (walk)",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 44,
+            "sgd": null,
+            "notes": "Per 2 pax",
+            "place_key": "lou_wong_chicken"
+          },
+          {
+            "time": "13:30",
+            "activity": "Concubine Lane + Old Town walk",
+            "route": "Walk",
+            "km": 1.0,
+            "min": 20,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Shophouses and murals",
+            "place_key": "concubine_lane"
+          },
+          {
+            "time": "15:00",
+            "activity": "Ipoh Railway Station + Birch Clock Tower",
+            "route": "Old Town → station (walk)",
+            "km": 0.4,
+            "min": 6,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Photo stop",
+            "place_key": "ipoh_railway_station"
+          },
+          {
+            "time": "16:30",
+            "activity": "White coffee at Sin Yoon Loong",
+            "route": "Station → Sin Yoon Loong",
+            "km": 1.4,
+            "min": 7,
+            "cost_local": 16,
+            "sgd": null,
+            "notes": "Iced white coffee + kaya toast",
+            "place_key": "sin_yoon_loong"
+          },
+          {
+            "time": "18:00",
+            "activity": "Rest at hotel",
+            "route": "Walk back",
+            "km": 1.0,
+            "min": 8,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "19:30",
+            "activity": "Dinner — Old Town kopitiam",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "Simple noodles + chicken",
+            "place_key": null
+          },
+          {
+            "time": "21:00",
+            "activity": "Night walk along Kinta River",
+            "route": "",
+            "km": 1.0,
+            "min": 15,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": "ipoh_old_town"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 2 — Mon 21 Dec: Cave temples + Tambun",
+        "stop": "Ipoh",
+        "rows": [
+          {
+            "time": "08:00",
+            "activity": "Breakfast — Foh San dim sum",
+            "route": "Hotel → Foh San (walk)",
+            "km": 0.3,
+            "min": 4,
+            "cost_local": 25,
+            "sgd": null,
+            "notes": "Go early; queue builds after 8:30",
+            "place_key": "foh_san_dim_sum"
+          },
+          {
+            "time": "10:00",
+            "activity": "Kek Lok Tong Cave Temple",
+            "route": "Old Town → Gunung Rapat",
+            "km": 10.5,
+            "min": 20,
+            "cost_local": 25,
+            "sgd": null,
+            "notes": "Grab; free entry, donation",
+            "place_key": "kek_lok_tong"
+          },
+          {
+            "time": "11:30",
+            "activity": "Sam Poh Tong Temple",
+            "route": "Kek Lok Tong → Sam Poh Tong",
+            "km": 1.2,
+            "min": 5,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Turtle pond + cave climb",
+            "place_key": "sam_poh_tong"
+          },
+          {
+            "time": "12:45",
+            "activity": "Lunch — Chang Jiang White Coffee",
+            "route": "Sam Poh Tong → Pasir Puteh",
+            "km": 4.0,
+            "min": 8,
+            "cost_local": 28,
+            "sgd": null,
+            "notes": "Coffee + noodles",
+            "place_key": "chang_jiang_white_coffee"
+          },
+          {
+            "time": "14:00",
+            "activity": "Lost World of Tambun (hot springs + water park)",
+            "route": "Pasir Puteh → Tambun",
+            "km": 8.0,
+            "min": 15,
+            "cost_local": 190,
+            "sgd": null,
+            "notes": "RM95/pax; bring swimwear",
+            "place_key": "lost_world_tambun"
+          },
+          {
+            "time": "17:30",
+            "activity": "Return to hotel / shower",
+            "route": "Tambun → Old Town",
+            "km": 10.0,
+            "min": 20,
+            "cost_local": 28,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "19:30",
+            "activity": "Dinner — Ipoh Parade area",
+            "route": "Walk/Grab",
+            "km": 1.2,
+            "min": 6,
+            "cost_local": 35,
+            "sgd": null,
+            "notes": "Mall restaurants if raining",
+            "place_key": "ipoh_parade"
+          },
+          {
+            "time": "21:00",
+            "activity": "Rest",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Pack snacks for tomorrow",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 3 — Tue 22 Dec: Kellie's Castle + heritage",
+        "stop": "Ipoh",
+        "rows": [
+          {
+            "time": "08:00",
+            "activity": "Breakfast at hotel / kopitiam",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "09:15",
+            "activity": "Kellie's Castle, Batu Gajah",
+            "route": "Old Town → Batu Gajah",
+            "km": 26.0,
+            "min": 35,
+            "cost_local": 90,
+            "sgd": null,
+            "notes": "RM10 entry + Grab; go early",
+            "place_key": "kellies_castle"
+          },
+          {
+            "time": "12:30",
+            "activity": "Lunch — Little India banana leaf",
+            "route": "Batu Gajah → Old Town",
+            "km": 26.0,
+            "min": 35,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "Cheap thali",
+            "place_key": "little_india_ipoh"
+          },
+          {
+            "time": "14:00",
+            "activity": "Han Chin Pet Soo guided tour",
+            "route": "Little India → museum (walk)",
+            "km": 0.3,
+            "min": 4,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Book online; closed Mon",
+            "place_key": "han_chin_pet_soo"
+          },
+          {
+            "time": "15:30",
+            "activity": "Ipoh Parade mall / souvenirs",
+            "route": "Museum → mall",
+            "km": 1.2,
+            "min": 6,
+            "cost_local": 40,
+            "sgd": null,
+            "notes": "Rain refuge",
+            "place_key": "ipoh_parade"
+          },
+          {
+            "time": "17:00",
+            "activity": "Rest at hotel",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "19:00",
+            "activity": "Dinner — Aun Kheng Lim salt-baked chicken",
+            "route": "Hotel → shop (walk)",
+            "km": 0.6,
+            "min": 6,
+            "cost_local": 45,
+            "sgd": null,
+            "notes": "Call ahead; takeaway",
+            "place_key": "aun_kheng_lim"
+          },
+          {
+            "time": "20:30",
+            "activity": "Pack for Penang transfer",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 4 — Wed 23 Dec: Ipoh → Penang",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "07:30",
+            "activity": "Breakfast + check out",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "Store bags if train later",
+            "place_key": null
+          },
+          {
+            "time": "08:30",
+            "activity": "Grab to Ipoh railway station",
+            "route": "Hotel → station",
+            "km": 0.5,
+            "min": 5,
+            "cost_local": 12,
+            "sgd": null,
+            "notes": "",
+            "place_key": "ipoh_railway_station"
+          },
+          {
+            "time": "09:00",
+            "activity": "ETS train Ipoh → Butterworth",
+            "route": "Ipoh → Butterworth",
+            "km": 160.0,
+            "min": 120,
+            "cost_local": 100,
+            "sgd": null,
+            "notes": "~RM50/pax; book seats early",
+            "place_key": null
+          },
+          {
+            "time": "11:15",
+            "activity": "Ferry Butterworth → George Town",
+            "route": "Butterworth → George Town",
+            "km": 3.0,
+            "min": 20,
+            "cost_local": 4,
+            "sgd": null,
+            "notes": "RM2/pax; or Grab via bridge",
+            "place_key": null
+          },
+          {
+            "time": "12:00",
+            "activity": "Check in George Town hotel",
+            "route": "Jetty → hotel (walk)",
+            "km": 0.8,
+            "min": 10,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Ask for early check-in",
+            "place_key": "george_town_heritage"
+          },
+          {
+            "time": "13:00",
+            "activity": "Lunch — Line Clear nasi kandar",
+            "route": "Walk",
+            "km": 0.4,
+            "min": 5,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "Back-alley classic",
+            "place_key": "line_clear_nasi_kandar"
+          },
+          {
+            "time": "14:30",
+            "activity": "Armenian Street art + Chew Jetty",
+            "route": "Walk",
+            "km": 1.0,
+            "min": 15,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Mural queue is short now",
+            "place_key": "armenian_street_art"
+          },
+          {
+            "time": "16:00",
+            "activity": "Chew Jetty clan village",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 8,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Living village; be respectful",
+            "place_key": "chew_jetty"
+          },
+          {
+            "time": "17:00",
+            "activity": "Penang Road chendul",
+            "route": "Walk",
+            "km": 0.7,
+            "min": 10,
+            "cost_local": 10,
+            "sgd": null,
+            "notes": "Cash only",
+            "place_key": "penang_road_chendul"
+          },
+          {
+            "time": "18:30",
+            "activity": "Rest at hotel",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "19:30",
+            "activity": "Dinner — New Lane hawker centre",
+            "route": "Hotel → New Lane",
+            "km": 0.9,
+            "min": 10,
+            "cost_local": 40,
+            "sgd": null,
+            "notes": "Multiple stalls; bring tissues",
+            "place_key": "new_lane_hawker"
+          },
+          {
+            "time": "21:30",
+            "activity": "Chulia Street night walk",
+            "route": "New Lane → Chulia St",
+            "km": 0.6,
+            "min": 8,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "One drink max if tired",
+            "place_key": "chulia_street"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 5 — Thu 24 Dec: George Town heritage",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "08:30",
+            "activity": "Breakfast at hotel",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "09:30",
+            "activity": "Khoo Kongsi clan house",
+            "route": "Hotel → Cannon Square",
+            "km": 0.4,
+            "min": 5,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "RM10/pax",
+            "place_key": "khoo_kongsi"
+          },
+          {
+            "time": "10:45",
+            "activity": "Pinang Peranakan Mansion",
+            "route": "Khoo Kongsi → Church St",
+            "km": 0.6,
+            "min": 8,
+            "cost_local": 50,
+            "sgd": null,
+            "notes": "RM25/pax",
+            "place_key": "pinang_peranakan_mansion"
+          },
+          {
+            "time": "12:15",
+            "activity": "Lunch — Hameediyah murtabak",
+            "route": "Mansion → Campbell St",
+            "km": 0.5,
+            "min": 7,
+            "cost_local": 36,
+            "sgd": null,
+            "notes": "Share a mutton murtabak",
+            "place_key": "hameediyah"
+          },
+          {
+            "time": "14:00",
+            "activity": "Blue Mansion guided tour",
+            "route": "Campbell St → Lebuh Leith",
+            "km": 0.8,
+            "min": 10,
+            "cost_local": 50,
+            "sgd": null,
+            "notes": "Book the 14:00 slot",
+            "place_key": "cheong_fatt_tze_blue_mansion"
+          },
+          {
+            "time": "15:30",
+            "activity": "Penang State Museum",
+            "route": "Blue Mansion → museum",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 10,
+            "sgd": null,
+            "notes": "Air-conditioned",
+            "place_key": "penang_state_museum"
+          },
+          {
+            "time": "17:00",
+            "activity": "Rest / hotel pool",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "19:30",
+            "activity": "Christmas Eve dinner — Gurney Drive",
+            "route": "Hotel → Gurney Drive",
+            "km": 2.6,
+            "min": 12,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "Seafront hawkers; go before 20:00",
+            "place_key": "gurney_drive"
+          },
+          {
+            "time": "21:30",
+            "activity": "Return to hotel",
+            "route": "Gurney → George Town",
+            "km": 2.6,
+            "min": 12,
+            "cost_local": 15,
+            "sgd": null,
+            "notes": "Grab",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 6 — Fri 25 Dec: Penang Hill + Kek Lok Si",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "07:15",
+            "activity": "Grab to Penang Hill funicular",
+            "route": "George Town → Ayer Itam",
+            "km": 6.0,
+            "min": 18,
+            "cost_local": 18,
+            "sgd": null,
+            "notes": "Beat the Christmas crowd",
+            "place_key": "penang_hill"
+          },
+          {
+            "time": "07:45",
+            "activity": "Penang Hill funicular + view deck",
+            "route": "Lower station → top",
+            "km": 2.0,
+            "min": 15,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "RM30/pax return",
+            "place_key": "penang_hill"
+          },
+          {
+            "time": "10:30",
+            "activity": "Kek Lok Si Temple",
+            "route": "Penang Hill → Ayer Itam",
+            "km": 2.5,
+            "min": 8,
+            "cost_local": 16,
+            "sgd": null,
+            "notes": "Pagoda + funicular extras",
+            "place_key": "kek_lok_si"
+          },
+          {
+            "time": "12:30",
+            "activity": "Lunch — Air Itam asam laksa",
+            "route": "Kek Lok Si → market",
+            "km": 1.0,
+            "min": 5,
+            "cost_local": 16,
+            "sgd": null,
+            "notes": "Cash only",
+            "place_key": "air_itam_laksa"
+          },
+          {
+            "time": "14:00",
+            "activity": "Return to hotel / rest",
+            "route": "Ayer Itam → George Town",
+            "km": 7.0,
+            "min": 20,
+            "cost_local": 18,
+            "sgd": null,
+            "notes": "Afternoon storm likely",
+            "place_key": null
+          },
+          {
+            "time": "16:00",
+            "activity": "Pool / spa / cafe time",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 40,
+            "sgd": null,
+            "notes": "Christmas Day — many shops closed",
+            "place_key": null
+          },
+          {
+            "time": "19:00",
+            "activity": "Dinner at hotel / open restaurant",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 70,
+            "sgd": null,
+            "notes": "Book ahead for Christmas",
+            "place_key": null
+          },
+          {
+            "time": "21:00",
+            "activity": "Quiet night",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 7 — Sat 26 Dec: North coast + Entopia",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "09:00",
+            "activity": "Batu Ferringhi beach walk",
+            "route": "George Town → Batu Ferringhi",
+            "km": 12.0,
+            "min": 25,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "Rough surf in Dec; no swimming if red flag",
+            "place_key": "batu_ferringhi"
+          },
+          {
+            "time": "11:00",
+            "activity": "Entopia butterfly farm",
+            "route": "Beach → Teluk Bahang",
+            "km": 3.0,
+            "min": 8,
+            "cost_local": 120,
+            "sgd": null,
+            "notes": "RM60/pax; indoor sections",
+            "place_key": "entopia"
+          },
+          {
+            "time": "13:00",
+            "activity": "Lunch — north coast cafe",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 40,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "14:30",
+            "activity": "Tropical Spice Garden",
+            "route": "Entopia → Teluk Bahang",
+            "km": 1.0,
+            "min": 5,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "RM30/pax; insect repellent",
+            "place_key": "tropical_spice_garden"
+          },
+          {
+            "time": "16:30",
+            "activity": "Return to hotel / rest",
+            "route": "Teluk Bahang → George Town",
+            "km": 14.0,
+            "min": 30,
+            "cost_local": 32,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "18:30",
+            "activity": "Batu Ferringhi Night Market",
+            "route": "George Town → Batu Ferringhi",
+            "km": 12.0,
+            "min": 25,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "Cash; satay + grilled seafood",
+            "place_key": "batu_ferringhi_night_market"
+          },
+          {
+            "time": "20:00",
+            "activity": "Dinner at night market",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 50,
+            "sgd": null,
+            "notes": "",
+            "place_key": "batu_ferringhi_night_market"
+          },
+          {
+            "time": "21:30",
+            "activity": "Grab back to hotel",
+            "route": "Batu Ferringhi → George Town",
+            "km": 12.0,
+            "min": 25,
+            "cost_local": 32,
+            "sgd": null,
+            "notes": "Surge after 22:00",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 8 — Sun 27 Dec: Food crawl + museums",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "08:30",
+            "activity": "Breakfast — local kopitiam",
+            "route": "Walk",
+            "km": 0.4,
+            "min": 5,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "09:30",
+            "activity": "Clan jetties + remaining street art",
+            "route": "Walk",
+            "km": 1.0,
+            "min": 15,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Chew Jetty + Weld Quay",
+            "place_key": "chew_jetty"
+          },
+          {
+            "time": "11:00",
+            "activity": "Penang Camera Museum",
+            "route": "Weld Quay → Lebuh Muntri",
+            "km": 1.2,
+            "min": 12,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "RM30/pax; rain-proof",
+            "place_key": "camera_museum"
+          },
+          {
+            "time": "12:30",
+            "activity": "Lunch — Siam Road char koay teow",
+            "route": "Muntri → Siam Road",
+            "km": 1.0,
+            "min": 10,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "Queue 30-60min; closed Sun-Mon — swap to New Lane if shut",
+            "place_key": "siam_road_char_koay_teow"
+          },
+          {
+            "time": "14:30",
+            "activity": "Rest / pack",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "16:30",
+            "activity": "Love Lane cafe / beer",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 44,
+            "sgd": null,
+            "notes": "Quiet afternoon",
+            "place_key": "love_lane"
+          },
+          {
+            "time": "18:00",
+            "activity": "Sunset at Gurney Drive",
+            "route": "Love Lane → Gurney",
+            "km": 2.6,
+            "min": 12,
+            "cost_local": 15,
+            "sgd": null,
+            "notes": "Seafront walk",
+            "place_key": "gurney_drive"
+          },
+          {
+            "time": "19:30",
+            "activity": "Farewell dinner — hawker spread",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "Char kway teow, satay, cendul",
+            "place_key": "new_lane_hawker"
+          },
+          {
+            "time": "21:30",
+            "activity": "Pack + check flight",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 9 — Mon 28 Dec: Depart Penang",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "07:30",
+            "activity": "Breakfast + check out",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "Settle any extras",
+            "place_key": null
+          },
+          {
+            "time": "08:30",
+            "activity": "Grab to Penang International Airport",
+            "route": "George Town → PEN",
+            "km": 18.0,
+            "min": 35,
+            "cost_local": 55,
+            "sgd": null,
+            "notes": "Allow extra time in holiday traffic",
+            "place_key": null
+          },
+          {
+            "time": "09:10",
+            "activity": "Airport check-in + security",
+            "route": "PEN departure",
+            "km": null,
+            "min": 120,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "3hr buffer for international",
+            "place_key": null
+          },
+          {
+            "time": "12:00",
+            "activity": "Flight PEN→SIN",
+            "route": "Penang → Singapore",
+            "km": null,
+            "min": 90,
+            "cost_local": null,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "15:30",
+            "activity": "Land Singapore",
+            "route": "Changi arrival",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Home before New Year",
+            "place_key": null
+          }
+        ]
+      }
+    ],
+    "v2_relaxed": [
+      {
+        "day_label": "Day 1 — Sun 20 Dec: Soft arrival",
+        "stop": "Ipoh",
+        "rows": [
+          {
+            "time": "09:40",
+            "activity": "Land IPH, slow coffee",
+            "route": "IPH → Old Town",
+            "km": 6.0,
+            "min": 15,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "Skip the long walk; taxi to hotel",
+            "place_key": null
+          },
+          {
+            "time": "12:30",
+            "activity": "Lunch at Lou Wong",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 44,
+            "sgd": null,
+            "notes": "",
+            "place_key": "lou_wong_chicken"
+          },
+          {
+            "time": "15:00",
+            "activity": "Concubine Lane at a slow pace",
+            "route": "Walk",
+            "km": 0.6,
+            "min": 10,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "One cafe stop",
+            "place_key": "concubine_lane"
+          },
+          {
+            "time": "18:00",
+            "activity": "Early dinner + rest",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "No late night",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 2 — Mon 21 Dec: One cave temple + hot springs",
+        "stop": "Ipoh",
+        "rows": [
+          {
+            "time": "09:00",
+            "activity": "Breakfast, no rush",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "10:30",
+            "activity": "Kek Lok Tong only",
+            "route": "Old Town → Gunung Rapat",
+            "km": 10.5,
+            "min": 20,
+            "cost_local": 25,
+            "sgd": null,
+            "notes": "Skip Sam Poh Tong",
+            "place_key": "kek_lok_tong"
+          },
+          {
+            "time": "13:00",
+            "activity": "Long lunch at Chang Jiang",
+            "route": "",
+            "km": 4.0,
+            "min": 8,
+            "cost_local": 28,
+            "sgd": null,
+            "notes": "",
+            "place_key": "chang_jiang_white_coffee"
+          },
+          {
+            "time": "15:00",
+            "activity": "Lost World hot springs (2hr only)",
+            "route": "Pasir Puteh → Tambun",
+            "km": 8.0,
+            "min": 15,
+            "cost_local": 190,
+            "sgd": null,
+            "notes": "Skip water slides",
+            "place_key": "lost_world_tambun"
+          },
+          {
+            "time": "19:00",
+            "activity": "Dinner near hotel",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 3 — Tue 22 Dec: Heritage, no day trip",
+        "stop": "Ipoh",
+        "rows": [
+          {
+            "time": "09:30",
+            "activity": "Late breakfast",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "Skip Kellie's Castle",
+            "place_key": null
+          },
+          {
+            "time": "11:00",
+            "activity": "Old Town heritage walk",
+            "route": "Walk",
+            "km": 1.0,
+            "min": 20,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Station + clock tower",
+            "place_key": "ipoh_old_town"
+          },
+          {
+            "time": "14:00",
+            "activity": "Han Chin Pet Soo tour",
+            "route": "Walk",
+            "km": 0.3,
+            "min": 4,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Book ahead",
+            "place_key": "han_chin_pet_soo"
+          },
+          {
+            "time": "16:30",
+            "activity": "Coffee + pack",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 16,
+            "sgd": null,
+            "notes": "",
+            "place_key": "sin_yoon_loong"
+          },
+          {
+            "time": "19:00",
+            "activity": "Early dinner",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 45,
+            "sgd": null,
+            "notes": "",
+            "place_key": "aun_kheng_lim"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 4 — Wed 23 Dec: Transfer to Penang",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "09:00",
+            "activity": "Breakfast + check out",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "Late ETS",
+            "place_key": null
+          },
+          {
+            "time": "10:00",
+            "activity": "ETS to Butterworth",
+            "route": "Ipoh → Butterworth",
+            "km": 160.0,
+            "min": 120,
+            "cost_local": 100,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "12:30",
+            "activity": "Ferry + check in",
+            "route": "Butterworth → George Town",
+            "km": 3.0,
+            "min": 20,
+            "cost_local": 4,
+            "sgd": null,
+            "notes": "",
+            "place_key": "george_town_heritage"
+          },
+          {
+            "time": "14:00",
+            "activity": "Lunch, then rest",
+            "route": "Walk",
+            "km": 0.4,
+            "min": 5,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "Skip the afternoon walk",
+            "place_key": "line_clear_nasi_kandar"
+          },
+          {
+            "time": "19:00",
+            "activity": "Easy dinner at New Lane",
+            "route": "",
+            "km": 0.9,
+            "min": 10,
+            "cost_local": 40,
+            "sgd": null,
+            "notes": "",
+            "place_key": "new_lane_hawker"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 5 — Thu 24 Dec: Two heritage houses",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "10:00",
+            "activity": "Khoo Kongsi",
+            "route": "Walk",
+            "km": 0.4,
+            "min": 5,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "",
+            "place_key": "khoo_kongsi"
+          },
+          {
+            "time": "11:30",
+            "activity": "Pinang Peranakan Mansion",
+            "route": "Walk",
+            "km": 0.6,
+            "min": 8,
+            "cost_local": 50,
+            "sgd": null,
+            "notes": "",
+            "place_key": "pinang_peranakan_mansion"
+          },
+          {
+            "time": "13:00",
+            "activity": "Lunch at Hameediyah",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 7,
+            "cost_local": 36,
+            "sgd": null,
+            "notes": "",
+            "place_key": "hameediyah"
+          },
+          {
+            "time": "15:00",
+            "activity": "Rest / pool",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Skip Blue Mansion today",
+            "place_key": null
+          },
+          {
+            "time": "19:30",
+            "activity": "Christmas Eve dinner at Gurney",
+            "route": "Grab",
+            "km": 2.6,
+            "min": 12,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "",
+            "place_key": "gurney_drive"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 6 — Fri 25 Dec: Hill or temple, then rest",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "08:30",
+            "activity": "Late start; check weather",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "If hill is cloudy, swap to Kek Lok Si",
+            "place_key": null
+          },
+          {
+            "time": "10:00",
+            "activity": "Kek Lok Si Temple",
+            "route": "George Town → Ayer Itam",
+            "km": 8.0,
+            "min": 20,
+            "cost_local": 16,
+            "sgd": null,
+            "notes": "Covered walkways",
+            "place_key": "kek_lok_si"
+          },
+          {
+            "time": "12:30",
+            "activity": "Air Itam laksa",
+            "route": "Walk",
+            "km": 1.0,
+            "min": 5,
+            "cost_local": 16,
+            "sgd": null,
+            "notes": "",
+            "place_key": "air_itam_laksa"
+          },
+          {
+            "time": "15:00",
+            "activity": "Rest, no second sight",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Christmas Day",
+            "place_key": null
+          },
+          {
+            "time": "19:00",
+            "activity": "Dinner at hotel",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 70,
+            "sgd": null,
+            "notes": "Book ahead",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 7 — Sat 26 Dec: Beach afternoon only",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "10:30",
+            "activity": "Slow breakfast",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "12:00",
+            "activity": "Batu Ferringhi beach + lunch",
+            "route": "George Town → Batu Ferringhi",
+            "km": 12.0,
+            "min": 25,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "Skip Entopia",
+            "place_key": "batu_ferringhi"
+          },
+          {
+            "time": "15:30",
+            "activity": "Back to hotel / rest",
+            "route": "",
+            "km": 12.0,
+            "min": 25,
+            "cost_local": 32,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "19:00",
+            "activity": "Dinner near hotel",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 40,
+            "sgd": null,
+            "notes": "",
+            "place_key": "new_lane_hawker"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 8 — Sun 27 Dec: Food, no queue",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "09:30",
+            "activity": "Breakfast + street art",
+            "route": "Walk",
+            "km": 0.8,
+            "min": 12,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "Skip Siam Road queue",
+            "place_key": "armenian_street_art"
+          },
+          {
+            "time": "12:00",
+            "activity": "Camera Museum",
+            "route": "Walk",
+            "km": 1.0,
+            "min": 10,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "",
+            "place_key": "camera_museum"
+          },
+          {
+            "time": "14:00",
+            "activity": "Long cafe lunch",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "16:30",
+            "activity": "Pack + sunset walk",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "",
+            "place_key": "gurney_drive"
+          },
+          {
+            "time": "19:30",
+            "activity": "Farewell hawker dinner",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 50,
+            "sgd": null,
+            "notes": "",
+            "place_key": "new_lane_hawker"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 9 — Mon 28 Dec: Depart",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "08:00",
+            "activity": "Breakfast + check out",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "09:00",
+            "activity": "Grab to PEN",
+            "route": "George Town → PEN",
+            "km": 18.0,
+            "min": 35,
+            "cost_local": 55,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "12:00",
+            "activity": "Flight PEN→SIN",
+            "route": "Penang → Singapore",
+            "km": null,
+            "min": 90,
+            "cost_local": null,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          }
+        ]
+      }
+    ],
+    "v3_weather": [
+      {
+        "day_label": "Day 1 — Sun 20 Dec: Arrive Ipoh (rain plan)",
+        "stop": "Ipoh",
+        "rows": [
+          {
+            "time": "09:40",
+            "activity": "Land + Grab to hotel",
+            "route": "IPH → Old Town",
+            "km": 6.0,
+            "min": 15,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "12:00",
+            "activity": "Lunch at Lou Wong (covered)",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 44,
+            "sgd": null,
+            "notes": "Indoor seating",
+            "place_key": "lou_wong_chicken"
+          },
+          {
+            "time": "14:00",
+            "activity": "Ipoh Parade mall instead of lane walk",
+            "route": "Grab",
+            "km": 1.2,
+            "min": 6,
+            "cost_local": 12,
+            "sgd": null,
+            "notes": "Rain backup",
+            "place_key": "ipoh_parade"
+          },
+          {
+            "time": "17:00",
+            "activity": "Coffee at Sin Yoon Loong",
+            "route": "",
+            "km": 1.4,
+            "min": 7,
+            "cost_local": 16,
+            "sgd": null,
+            "notes": "",
+            "place_key": "sin_yoon_loong"
+          },
+          {
+            "time": "19:30",
+            "activity": "Dinner near hotel",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 2 — Mon 21 Dec: Indoor caves + hot springs",
+        "stop": "Ipoh",
+        "rows": [
+          {
+            "time": "09:00",
+            "activity": "Foh San dim sum",
+            "route": "Walk",
+            "km": 0.3,
+            "min": 4,
+            "cost_local": 25,
+            "sgd": null,
+            "notes": "",
+            "place_key": "foh_san_dim_sum"
+          },
+          {
+            "time": "10:30",
+            "activity": "Kek Lok Tong (cave = dry)",
+            "route": "Grab",
+            "km": 10.5,
+            "min": 20,
+            "cost_local": 25,
+            "sgd": null,
+            "notes": "Skip open garden if pouring",
+            "place_key": "kek_lok_tong"
+          },
+          {
+            "time": "14:00",
+            "activity": "Lost World hot springs (covered pools)",
+            "route": "Grab",
+            "km": 8.0,
+            "min": 15,
+            "cost_local": 190,
+            "sgd": null,
+            "notes": "Warm water in rain",
+            "place_key": "lost_world_tambun"
+          },
+          {
+            "time": "18:30",
+            "activity": "Dinner at Ipoh Parade",
+            "route": "",
+            "km": 1.2,
+            "min": 6,
+            "cost_local": 35,
+            "sgd": null,
+            "notes": "",
+            "place_key": "ipoh_parade"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 3 — Tue 22 Dec: Museums + mall",
+        "stop": "Ipoh",
+        "rows": [
+          {
+            "time": "09:30",
+            "activity": "Han Chin Pet Soo tour",
+            "route": "Walk",
+            "km": 0.3,
+            "min": 4,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Skip Kellie's Castle if storm",
+            "place_key": "han_chin_pet_soo"
+          },
+          {
+            "time": "11:30",
+            "activity": "Little India lunch",
+            "route": "Walk",
+            "km": 0.4,
+            "min": 5,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "",
+            "place_key": "little_india_ipoh"
+          },
+          {
+            "time": "13:30",
+            "activity": "Ipoh Parade + cinema",
+            "route": "Grab",
+            "km": 1.2,
+            "min": 6,
+            "cost_local": 40,
+            "sgd": null,
+            "notes": "Full indoor afternoon",
+            "place_key": "ipoh_parade"
+          },
+          {
+            "time": "19:00",
+            "activity": "Salt-baked chicken takeaway",
+            "route": "",
+            "km": 0.6,
+            "min": 6,
+            "cost_local": 45,
+            "sgd": null,
+            "notes": "",
+            "place_key": "aun_kheng_lim"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 4 — Wed 23 Dec: Transfer in the dry window",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "09:00",
+            "activity": "ETS Ipoh → Butterworth",
+            "route": "Ipoh → Butterworth",
+            "km": 160.0,
+            "min": 120,
+            "cost_local": 100,
+            "sgd": null,
+            "notes": "Train is weather-proof",
+            "place_key": null
+          },
+          {
+            "time": "12:15",
+            "activity": "Ferry + check in",
+            "route": "Butterworth → George Town",
+            "km": 3.0,
+            "min": 20,
+            "cost_local": 4,
+            "sgd": null,
+            "notes": "Covered ferry terminal",
+            "place_key": null
+          },
+          {
+            "time": "13:30",
+            "activity": "Lunch at Line Clear",
+            "route": "Walk",
+            "km": 0.4,
+            "min": 5,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "",
+            "place_key": "line_clear_nasi_kandar"
+          },
+          {
+            "time": "15:00",
+            "activity": "Penang State Museum",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 10,
+            "sgd": null,
+            "notes": "Indoor swap for street art",
+            "place_key": "penang_state_museum"
+          },
+          {
+            "time": "19:00",
+            "activity": "New Lane dinner (covered stalls)",
+            "route": "",
+            "km": 0.9,
+            "min": 10,
+            "cost_local": 40,
+            "sgd": null,
+            "notes": "",
+            "place_key": "new_lane_hawker"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 5 — Thu 24 Dec: Heritage houses (indoor)",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "10:00",
+            "activity": "Khoo Kongsi",
+            "route": "Walk",
+            "km": 0.4,
+            "min": 5,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "Covered courtyard",
+            "place_key": "khoo_kongsi"
+          },
+          {
+            "time": "11:30",
+            "activity": "Pinang Peranakan Mansion",
+            "route": "Walk",
+            "km": 0.6,
+            "min": 8,
+            "cost_local": 50,
+            "sgd": null,
+            "notes": "Fully indoor",
+            "place_key": "pinang_peranakan_mansion"
+          },
+          {
+            "time": "13:00",
+            "activity": "Hameediyah lunch",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 7,
+            "cost_local": 36,
+            "sgd": null,
+            "notes": "",
+            "place_key": "hameediyah"
+          },
+          {
+            "time": "15:00",
+            "activity": "Blue Mansion tour",
+            "route": "Walk",
+            "km": 0.8,
+            "min": 10,
+            "cost_local": 50,
+            "sgd": null,
+            "notes": "Indoor",
+            "place_key": "cheong_fatt_tze_blue_mansion"
+          },
+          {
+            "time": "19:00",
+            "activity": "Gurney Drive (covered centre)",
+            "route": "Grab",
+            "km": 2.6,
+            "min": 12,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "",
+            "place_key": "gurney_drive"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 6 — Fri 25 Dec: Temple instead of hill",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "09:00",
+            "activity": "Skip Penang Hill if cloud/rain",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "Visibility poor in monsoon",
+            "place_key": null
+          },
+          {
+            "time": "10:00",
+            "activity": "Kek Lok Si covered temple",
+            "route": "Grab",
+            "km": 8.0,
+            "min": 20,
+            "cost_local": 18,
+            "sgd": null,
+            "notes": "Pagoda + covered walkways",
+            "place_key": "kek_lok_si"
+          },
+          {
+            "time": "12:30",
+            "activity": "Air Itam laksa",
+            "route": "Walk",
+            "km": 1.0,
+            "min": 5,
+            "cost_local": 16,
+            "sgd": null,
+            "notes": "",
+            "place_key": "air_itam_laksa"
+          },
+          {
+            "time": "14:30",
+            "activity": "Cafe + hotel rest",
+            "route": "Grab",
+            "km": 7.0,
+            "min": 20,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "19:00",
+            "activity": "Dinner at hotel",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 70,
+            "sgd": null,
+            "notes": "Christmas booking",
+            "place_key": null
+          }
+        ]
+      },
+      {
+        "day_label": "Day 7 — Sat 26 Dec: Entopia + Spice Garden (mostly covered)",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "10:00",
+            "activity": "Entopia butterfly farm",
+            "route": "Grab",
+            "km": 14.0,
+            "min": 28,
+            "cost_local": 130,
+            "sgd": null,
+            "notes": "Indoor discovery centre",
+            "place_key": "entopia"
+          },
+          {
+            "time": "12:30",
+            "activity": "Lunch at Teluk Bahang",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 40,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "14:00",
+            "activity": "Tropical Spice Garden (short loop)",
+            "route": "Walk",
+            "km": 1.0,
+            "min": 5,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "Skip if heavy rain",
+            "place_key": "tropical_spice_garden"
+          },
+          {
+            "time": "16:00",
+            "activity": "Back to hotel / rest",
+            "route": "Grab",
+            "km": 14.0,
+            "min": 30,
+            "cost_local": 32,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "19:00",
+            "activity": "Indoor dinner near hotel",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 50,
+            "sgd": null,
+            "notes": "Skip night market if pouring",
+            "place_key": "new_lane_hawker"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 8 — Sun 27 Dec: Museums + cafes",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "10:00",
+            "activity": "Camera Museum",
+            "route": "Walk",
+            "km": 1.0,
+            "min": 10,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "Indoor",
+            "place_key": "camera_museum"
+          },
+          {
+            "time": "12:00",
+            "activity": "Lunch at New Lane",
+            "route": "Walk",
+            "km": 0.9,
+            "min": 10,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "",
+            "place_key": "new_lane_hawker"
+          },
+          {
+            "time": "14:00",
+            "activity": "Cafe + packing",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 30,
+            "sgd": null,
+            "notes": "Skip Siam Road queue",
+            "place_key": null
+          },
+          {
+            "time": "17:00",
+            "activity": "Love Lane covered bar",
+            "route": "Walk",
+            "km": 0.5,
+            "min": 6,
+            "cost_local": 44,
+            "sgd": null,
+            "notes": "",
+            "place_key": "love_lane"
+          },
+          {
+            "time": "19:30",
+            "activity": "Farewell dinner",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "",
+            "place_key": "gurney_drive"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 9 — Mon 28 Dec: Depart (buffer for delays)",
+        "stop": "Penang",
+        "rows": [
+          {
+            "time": "07:30",
+            "activity": "Breakfast + check out",
+            "route": "",
+            "km": null,
+            "min": 0,
+            "cost_local": 20,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          },
+          {
+            "time": "08:30",
+            "activity": "Grab to PEN (allow flood delay)",
+            "route": "George Town → PEN",
+            "km": 18.0,
+            "min": 45,
+            "cost_local": 60,
+            "sgd": null,
+            "notes": "Monsoon can slow traffic",
+            "place_key": null
+          },
+          {
+            "time": "09:30",
+            "activity": "Airport buffer",
+            "route": "PEN",
+            "km": null,
+            "min": 120,
+            "cost_local": 0,
+            "sgd": null,
+            "notes": "3hr international buffer",
+            "place_key": null
+          },
+          {
+            "time": "12:00",
+            "activity": "Flight PEN→SIN",
+            "route": "Penang → Singapore",
+            "km": null,
+            "min": 90,
+            "cost_local": null,
+            "sgd": null,
+            "notes": "",
+            "place_key": null
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "rate_local_per_sgd": 3.3,
+    "categories": [
+      {
+        "category": "Food (8 days, per pax)",
+        "low_local": 500,
+        "high_local": 900
+      },
+      {
+        "category": "Local transport (per pax/day)",
+        "low_local": 30,
+        "high_local": 60
+      },
+      {
+        "category": "Attractions (per pax total)",
+        "low_local": 180,
+        "high_local": 320
+      },
+      {
+        "category": "Ipoh → Penang transfer (per pax)",
+        "low_local": 60,
+        "high_local": 120
+      },
+      {
+        "category": "SIM/eSIM (one-time)",
+        "low_local": 30,
+        "high_local": 60
+      },
+      {
+        "category": "Souvenirs + buffer (per pax)",
+        "low_local": 200,
+        "high_local": 400
+      }
+    ],
+    "flight_sgd_low": 260,
+    "flight_sgd_high": 480,
+    "hotel_sgd_low": 55,
+    "hotel_sgd_high": 190
+  },
+  "activity_pricing": [
+    {
+      "category": "IPOH → PENANG TRANSFER — PICK ONE",
+      "paths": [
+        {
+          "name": "PATH 1 — ETS train + ferry",
+          "channel": "KTMB / Penang ferry",
+          "local_per_pax": 54,
+          "includes": "Ipoh→Butterworth ETS (~2hr) + ferry to George Town. Cheapest, weather-proof."
+        },
+        {
+          "name": "PATH 2 — Private car door-to-door",
+          "channel": "Grab / hotel car",
+          "local_per_pax": 0,
+          "includes": "~RM350-450 per car (2 pax ~RM200/pax), 2h15 direct. Best with luggage."
+        },
+        {
+          "name": "PATH 3 — Express bus",
+          "channel": "Easybook / RedBus",
+          "local_per_pax": 40,
+          "includes": "~3hr, less frequent; only if train sold out."
+        }
+      ],
+      "extras": [
+        {
+          "name": "Extra: Penang ferry pedestrian ticket",
+          "channel": "on-site",
+          "local_per_pax": 2,
+          "includes": "Butterworth→George Town"
+        }
+      ]
+    },
+    {
+      "category": "PENANG HILL — PICK ONE",
+      "paths": [
+        {
+          "name": "PATH 1 — Funicular return",
+          "channel": "Penang Hill official",
+          "local_per_pax": 30,
+          "includes": "Return funicular, foreigner rate."
+        },
+        {
+          "name": "PATH 2 — Funicular + The Habitat",
+          "channel": "Klook",
+          "local_per_pax": 55,
+          "includes": "Funicular + canopy walk entry."
+        },
+        {
+          "name": "PATH 3 — Grab to top (not allowed)",
+          "channel": "—",
+          "local_per_pax": 0,
+          "includes": "Private vehicles are restricted; use the funicular."
+        }
+      ]
+    },
+    {
+      "category": "KEK LOK SI — PICK ONE",
+      "paths": [
+        {
+          "name": "PATH 1 — DIY",
+          "channel": "on-site",
+          "local_per_pax": 8,
+          "includes": "Free entry + pagoda RM2 + funicular RM6."
+        },
+        {
+          "name": "PATH 2 — Grab + guide",
+          "channel": "Klook",
+          "local_per_pax": 45,
+          "includes": "Return transfer + 1hr guide."
+        }
+      ]
+    },
+    {
+      "category": "ENTOPIA — PICK ONE",
+      "paths": [
+        {
+          "name": "PATH 1 — Direct ticket",
+          "channel": "Entopia",
+          "local_per_pax": 60,
+          "includes": "General admission."
+        },
+        {
+          "name": "PATH 2 — Klook bundle",
+          "channel": "Klook",
+          "local_per_pax": 52,
+          "includes": "Discounted e-ticket; same-day entry."
+        }
+      ]
+    },
+    {
+      "category": "LOST WORLD TAMBUN — PICK ONE",
+      "paths": [
+        {
+          "name": "PATH 1 — Direct ticket",
+          "channel": "Sunway",
+          "local_per_pax": 95,
+          "includes": "Theme park + hot springs."
+        },
+        {
+          "name": "PATH 2 — Klook e-ticket",
+          "channel": "Klook",
+          "local_per_pax": 85,
+          "includes": "Discounted; date-specific."
+        }
+      ]
+    }
+  ],
+  "weather_plan_b": {
+    "emit": true,
+    "rationale": "Late December is the NE monsoon: Ipoh and especially Penang get frequent afternoon/evening downpours, with rough seas on the north coast. Plan outdoor sights for the morning and keep an indoor bank for each day.",
+    "decision_tree": [
+      {
+        "condition": "Clear / cloudy, no rain",
+        "trigger": "Radar clear for 4hr",
+        "action": "Run the v1 outdoor plan as written."
+      },
+      {
+        "condition": "Light showers",
+        "trigger": "Radar shows passing cells",
+        "action": "Keep the plan; carry umbrellas and move meals earlier."
+      },
+      {
+        "condition": "Heavy rain 1-2hr",
+        "trigger": "MetMalaysia advisory",
+        "action": "Swap the outdoor block for the nearest indoor bank item."
+      },
+      {
+        "condition": "Thunderstorm",
+        "trigger": "Lightning within 10km",
+        "action": "Stay indoors; move to museum/mall/cafe; skip hill and beach."
+      },
+      {
+        "condition": "Monsoon downpour / flood warning",
+        "trigger": "MetMalaysia orange/red",
+        "action": "Cancel outdoor day; use mall + hotel; allow extra airport time."
+      }
+    ],
+    "per_day_swaps": [
+      {
+        "day_label": "Day 2 — Cave temples + Tambun",
+        "swaps": [
+          {
+            "original": "Sam Poh Tong garden",
+            "why_risk": "Open hillside, slippery stairs",
+            "trigger": "Heavy rain",
+            "action": "Skip; stay longer at Kek Lok Tong",
+            "alt_local": 0,
+            "channel": "—"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 3 — Kellie's Castle",
+        "swaps": [
+          {
+            "original": "Kellie's Castle",
+            "why_risk": "Open ruins, 35min drive",
+            "trigger": "Thunderstorm",
+            "action": "Swap to Han Chin Pet Soo + Ipoh Parade",
+            "alt_local": 40,
+            "channel": "—"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 6 — Penang Hill",
+        "swaps": [
+          {
+            "original": "Penang Hill",
+            "why_risk": "Cloud/rain kills the view; funicular queues",
+            "trigger": "Rain or low cloud",
+            "action": "Kek Lok Si + Penang State Museum",
+            "alt_local": 30,
+            "channel": "—"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 7 — Batu Ferringhi",
+        "swaps": [
+          {
+            "original": "Beach + night market",
+            "why_risk": "Rough surf, open-air market",
+            "trigger": "Heavy rain / red flag",
+            "action": "Entopia + Spice Garden cafe + hotel dinner",
+            "alt_local": 120,
+            "channel": "—"
+          }
+        ]
+      },
+      {
+        "day_label": "Day 8 — Street art + Siam Road",
+        "swaps": [
+          {
+            "original": "Street art walk + CKT queue",
+            "why_risk": "Open lane, long outdoor queue",
+            "trigger": "Downpour",
+            "action": "Camera Museum + cafe lunch",
+            "alt_local": 60,
+            "channel": "—"
+          }
+        ]
+      }
+    ],
+    "indoor_bank": [
+      {
+        "name": "Ipoh Parade Mall",
+        "area": "Ipoh Garden",
+        "local_cost": 0,
+        "duration": "1-2hr",
+        "notes": "Cinema, supermarkets, chain food"
+      },
+      {
+        "name": "Han Chin Pet Soo",
+        "area": "Old Town, Ipoh",
+        "local_cost": 0,
+        "duration": "1hr",
+        "notes": "Booked guided tour"
+      },
+      {
+        "name": "Kek Lok Tong",
+        "area": "Gunung Rapat",
+        "local_cost": 0,
+        "duration": "1hr",
+        "notes": "Cave is naturally dry"
+      },
+      {
+        "name": "Penang State Museum",
+        "area": "Farquhar Street",
+        "local_cost": 5,
+        "duration": "1hr",
+        "notes": "Air-conditioned history"
+      },
+      {
+        "name": "Penang Camera Museum",
+        "area": "Lebuh Muntri",
+        "local_cost": 30,
+        "duration": "45min",
+        "notes": "Quirky, central"
+      },
+      {
+        "name": "Khoo Kongsi",
+        "area": "Cannon Square",
+        "local_cost": 10,
+        "duration": "1hr",
+        "notes": "Covered clan house"
+      },
+      {
+        "name": "Pinang Peranakan Mansion",
+        "area": "Church Street",
+        "local_cost": 25,
+        "duration": "1hr",
+        "notes": "Fully indoor"
+      },
+      {
+        "name": "Gurney Plaza / Komtar",
+        "area": "George Town",
+        "local_cost": 0,
+        "duration": "2hr",
+        "notes": "Malls for a washed-out afternoon"
+      }
+    ],
+    "booking_flex_tips": [
+      {
+        "label": "Hotels",
+        "text": "Book free-cancellation rates and re-check 2 weeks out; Christmas week in Penang sells out."
+      },
+      {
+        "label": "ETS train",
+        "text": "Book Ipoh→Butterworth seats early; refundable fares are worth it in monsoon season."
+      },
+      {
+        "label": "Penang Hill",
+        "text": "Buy a dated funicular slot online; if the forecast is bad, rebook rather than queue."
+      },
+      {
+        "label": "Flights",
+        "text": "Open-jaw SIN→IPH / PEN→SIN is usually cheaper than two returns; check AirAsia and Scoot."
+      }
+    ]
+  },
+  "distance_matrix": [
+    {
+      "from": "IPH Airport",
+      "to": "Ipoh Old Town hotels",
+      "km": 6.0,
+      "min": 15,
+      "fare_local": 30
+    },
+    {
+      "from": "Ipoh Old Town",
+      "to": "Kek Lok Tong",
+      "km": 10.5,
+      "min": 20,
+      "fare_local": 25
+    },
+    {
+      "from": "Ipoh Old Town",
+      "to": "Sam Poh Tong",
+      "km": 11.5,
+      "min": 22,
+      "fare_local": 28
+    },
+    {
+      "from": "Ipoh Old Town",
+      "to": "Kellie's Castle",
+      "km": 26.0,
+      "min": 35,
+      "fare_local": 45
+    },
+    {
+      "from": "Ipoh Old Town",
+      "to": "Lost World Tambun",
+      "km": 14.0,
+      "min": 25,
+      "fare_local": 30
+    },
+    {
+      "from": "Ipoh",
+      "to": "Butterworth (ETS)",
+      "km": 160.0,
+      "min": 120,
+      "fare_local": 50
+    },
+    {
+      "from": "Butterworth",
+      "to": "George Town (ferry)",
+      "km": 3.0,
+      "min": 20,
+      "fare_local": 2
+    },
+    {
+      "from": "George Town",
+      "to": "Penang Hill",
+      "km": 6.0,
+      "min": 18,
+      "fare_local": 18
+    },
+    {
+      "from": "George Town",
+      "to": "Kek Lok Si",
+      "km": 8.0,
+      "min": 20,
+      "fare_local": 18
+    },
+    {
+      "from": "George Town",
+      "to": "Batu Ferringhi",
+      "km": 12.0,
+      "min": 25,
+      "fare_local": 30
+    },
+    {
+      "from": "George Town",
+      "to": "Entopia",
+      "km": 14.0,
+      "min": 28,
+      "fare_local": 32
+    },
+    {
+      "from": "George Town",
+      "to": "PEN Airport",
+      "km": 18.0,
+      "min": 35,
+      "fare_local": 55
+    }
+  ],
+  "risk_flags": [
+    [
+      "Peak-season pricing",
+      "20-28 Dec is school holidays + Christmas. Book flights and Penang hotels now; prices rise sharply after mid-Nov."
+    ],
+    [
+      "NE monsoon",
+      "Penang is wettest Dec-Jan. Keep the v3 indoor plan and buy travel insurance that covers delays."
+    ],
+    [
+      "Christmas closures",
+      "Some Penang shops and restaurants close 24-26 Dec. Confirm opening hours and book Christmas Eve/Day dinner."
+    ],
+    [
+      "Transfer day",
+      "Ipoh→Penang eats ~3.5hr door-to-door. Do not book a fixed Penang activity before 15:00."
+    ],
+    [
+      "Mixed passports",
+      "Denmark 90 days, Philippines 30 days visa-free. Carry onward tickets; immigration may ask."
+    ],
+    [
+      "Street food",
+      "Ice, cut fruit and room-temperature items are the usual culprits. Drink bottled water; use reputable stalls."
+    ],
+    [
+      "Rough seas",
+      "North-coast beaches can have red flags in Dec. Do not swim outside lifeguard zones."
+    ],
+    [
+      "Grab surge",
+      "Rain + Christmas = surge pricing. Build 10-15min buffer and consider hotel cars for airport runs."
+    ]
+  ],
+  "booking_timeline": [
+    {
+      "window": "Now",
+      "lead_time": "6+ months",
+      "action": "Book open-jaw flights SIN→IPH and PEN→SIN",
+      "why": "Christmas week fares climb fast; open-jaw avoids backtracking"
+    },
+    {
+      "window": "Now",
+      "lead_time": "6+ months",
+      "action": "Book Ipoh and Penang hotels (free cancellation)",
+      "why": "George Town boutique rooms sell out for Christmas"
+    },
+    {
+      "window": "Now",
+      "lead_time": "6+ months",
+      "action": "Book ETS Ipoh→Butterworth seats",
+      "why": "Popular holiday service; refundable fare recommended"
+    },
+    {
+      "window": "2 months before",
+      "lead_time": "8 weeks",
+      "action": "Book Han Chin Pet Soo tour + Blue Mansion slot",
+      "why": "Small-group guided entry only"
+    },
+    {
+      "window": "2 months before",
+      "lead_time": "8 weeks",
+      "action": "Book Christmas Eve/Day dinner",
+      "why": "Many restaurants run set menus and fill up"
+    },
+    {
+      "window": "1 month before",
+      "lead_time": "4 weeks",
+      "action": "Buy Penang Hill + Entopia e-tickets",
+      "why": "Skip ticket queues in peak week"
+    },
+    {
+      "window": "2 weeks before",
+      "lead_time": "14 days",
+      "action": "Re-check weather + hotel prices",
+      "why": "Monsoon forecast and free-cancellation rebooking"
+    },
+    {
+      "window": "1 week before",
+      "lead_time": "7 days",
+      "action": "Buy travel insurance + eSIM",
+      "why": "Delay/rain coverage and data on arrival"
+    },
+    {
+      "window": "48 hours before",
+      "lead_time": "2 days",
+      "action": "Online check-in both flights",
+      "why": "Holiday queues at IPH/PEN"
+    }
+  ],
+  "practical_info": [
+    [
+      "Currency",
+      "Malaysian Ringgit (MYR). Cards widely accepted in malls; hawkers and night markets are cash."
+    ],
+    [
+      "Cash",
+      "Withdraw RM300-500 at IPH/PEN arrivals; many hawkers are cash-only."
+    ],
+    [
+      "SIM",
+      "Buy a Malaysian eSIM (CelcomDigi/Maxis) before landing; ~RM30-60 for 8 days."
+    ],
+    [
+      "Transport",
+      "Grab works in both cities. Penang also has a free CAT bus in the heritage core."
+    ],
+    [
+      "Power",
+      "Type G (UK 3-pin), 240V — same as Singapore. Danish Type C/K plugs need an adapter."
+    ],
+    [
+      "Water",
+      "Tap water is not potable. Bottled/filtered only; avoid ice from street stalls."
+    ],
+    [
+      "Dress",
+      "Light, breathable clothes; covered shoulders/knees for temples. Umbrella or rain jacket daily."
+    ],
+    [
+      "Language",
+      "Malay and English; Mandarin, Hokkien and Tamil widely spoken in Penang."
+    ],
+    [
+      "Tipping",
+      "Not expected; 10% service charge is common in restaurants."
+    ]
+  ],
+  "checklist": [
+    {
+      "category": "Documents",
+      "item": "Passports valid 6+ months (Denmark + Philippines)"
+    },
+    {
+      "category": "Documents",
+      "item": "Onward/return flight proof for immigration"
+    },
+    {
+      "category": "Documents",
+      "item": "Travel insurance covering rain delays and medical"
+    },
+    {
+      "category": "Money",
+      "item": "RM300-500 cash + cards; notify bank of travel"
+    },
+    {
+      "category": "Connectivity",
+      "item": "Malaysian eSIM installed and tested"
+    },
+    {
+      "category": "Health",
+      "item": "Mosquito repellent, sunscreen, ORS/rehydration salts"
+    },
+    {
+      "category": "Rain gear",
+      "item": "Compact umbrella, light rain jacket, dry bag for phone"
+    },
+    {
+      "category": "Temples",
+      "item": "Shoulder/knee cover for Kek Lok Si and cave temples"
+    },
+    {
+      "category": "Booking",
+      "item": "ETS seats, Blue Mansion tour, Han Chin Pet Soo, Christmas dinner"
+    },
+    {
+      "category": "Transport",
+      "item": "Grab app + card linked; save PEN/IPH airport pins"
+    },
+    {
+      "category": "Food",
+      "item": "List of must-eat stalls + cash for hawkers"
+    },
+    {
+      "category": "Electronics",
+      "item": "Type G adapter for Danish plugs, power bank"
+    }
+  ],
+  "hidden_gems_categorized": {
+    "Culture & history": [
+      {
+        "name": "Han Chin Pet Soo",
+        "distance": "0.1km",
+        "travel_time": "2min",
+        "why_quiet": "Guided tours only, small groups",
+        "notes": "Book online; closed Mon"
+      },
+      {
+        "name": "Penang State Museum",
+        "distance": "0.5km",
+        "travel_time": "6min",
+        "why_quiet": "Overshadowed by the mansions",
+        "notes": "Air-conditioned rain refuge"
+      }
+    ],
+    "Nature & coast": [
+      {
+        "name": "Tropical Spice Garden",
+        "distance": "14.5km",
+        "travel_time": "30min",
+        "why_quiet": "Most tourists skip Teluk Bahang",
+        "notes": "Bring repellent"
+      },
+      {
+        "name": "Batu Ferringhi",
+        "distance": "12km",
+        "travel_time": "25min",
+        "why_quiet": "Weekday mornings are empty",
+        "notes": "Check surf flags in Dec"
+      }
+    ],
+    "Food": [
+      {
+        "name": "Air Itam Asam Laksa",
+        "distance": "7km",
+        "travel_time": "18min",
+        "why_quiet": "Local market, not a tourist strip",
+        "notes": "Cash only"
+      },
+      {
+        "name": "Siam Road Char Koay Teow",
+        "distance": "1.2km",
+        "travel_time": "12min",
+        "why_quiet": "Famous but still a neighbourhood stall",
+        "notes": "Closed Sun-Mon; long queue"
+      }
+    ],
+    "Coffee & cafes": [
+      {
+        "name": "Sin Yoon Loong",
+        "distance": "1.4km",
+        "travel_time": "7min",
+        "why_quiet": "Old kopitiam, local crowd",
+        "notes": "Go before 11am"
+      },
+      {
+        "name": "Chang Jiang White Coffee",
+        "distance": "7.5km",
+        "travel_time": "15min",
+        "why_quiet": "Roastery away from Old Town",
+        "notes": "Good between caves and Tambun"
+      }
+    ]
+  },
+  "v1_v2_compare": [
+    {
+      "item": "Start time",
+      "v1": "07:00-09:00",
+      "v2": "09:00-10:30",
+      "why": "v2 protects sleep and avoids rush-hour heat"
+    },
+    {
+      "item": "Sights per day",
+      "v1": "4-7",
+      "v2": "2-4",
+      "why": "v2 drops one headline sight per day"
+    },
+    {
+      "item": "Kellie's Castle",
+      "v1": "Included",
+      "v2": "Dropped",
+      "why": "35min each way for a short visit"
+    },
+    {
+      "item": "Penang Hill",
+      "v1": "Included",
+      "v2": "Optional (weather-dependent)",
+      "why": "Queue + cloud risk"
+    },
+    {
+      "item": "Beach time",
+      "v1": "Morning + night market",
+      "v2": "Afternoon only",
+      "why": "Less sun/rain exposure"
+    },
+    {
+      "item": "Food stops",
+      "v1": "3-4/day",
+      "v2": "2-3/day",
+      "why": "Fewer queues, longer meals"
+    },
+    {
+      "item": "Rest blocks",
+      "v1": "1 short",
+      "v2": "1-2 long",
+      "why": "Monsoon humidity is draining"
+    }
+  ],
+  "transport_tips": [
+    "Ipoh→Penang: ETS train to Butterworth (~2hr, RM40-60) then ferry (RM2) is the cheapest weather-proof route.",
+    "A private car (~RM350-450) is worth it if you have two large suitcases or want door-to-door.",
+    "Penang's free CAT bus loops the heritage core; use it for short hops instead of Grab.",
+    "Grab is cheap in Ipoh (RM8-30) and reliable in Penang; expect surge during rain and after 22:00.",
+    "Allow 3 hours at PEN for international departures during the Christmas week.",
+    "If the ETS is sold out, book an express bus (Easybook) or a private car rather than a local train."
+  ],
+  "accommodation_recommendation": "Book one hotel per stop: Bedrock Hotel or M Boutique in Ipoh Old Town (3 nights), then Areca Hotel or Hotel Jen in George Town (5 nights). Choose free-cancellation rates and re-check two weeks out, because Christmas week pricing in Penang moves fast.",
+  "practical_links": {
+    "Flights": [
+      {
+        "label": "AirAsia",
+        "url": "https://www.airasia.com/"
+      },
+      {
+        "label": "Scoot",
+        "url": "https://www.flyscoot.com/"
+      }
+    ],
+    "Trains & buses": [
+      {
+        "label": "KTMB ETS",
+        "url": "https://www.ktmb.com.my/"
+      },
+      {
+        "label": "Easybook",
+        "url": "https://www.easybook.com/"
+      }
+    ],
+    "Weather": [
+      {
+        "label": "MetMalaysia",
+        "url": "https://www.met.gov.my/"
+      },
+      {
+        "label": "Windy",
+        "url": "https://www.windy.com/"
+      }
+    ],
+    "Tourism": [
+      {
+        "label": "Tourism Malaysia",
+        "url": "https://www.malaysia.travel/"
+      },
+      {
+        "label": "Penang Global Tourism",
+        "url": "https://www.mypenang.gov.my/"
+      },
+      {
+        "label": "Tourism Perak",
+        "url": "https://www.peraktourism.com.my/"
+      }
+    ],
+    "Maps": [
+      {
+        "label": "Google Maps — Ipoh Old Town",
+        "url": "https://www.google.com/maps/search/Ipoh+Old+Town"
+      },
+      {
+        "label": "Google Maps — George Town",
+        "url": "https://www.google.com/maps/search/George+Town+Penang"
+      }
+    ]
+  },
+  "maps": {
+    "regional": {
+      "zoom": 9,
+      "places": [
+        {
+          "lat": 4.5975,
+          "lon": 101.0785,
+          "label": "STOP 1\nIPOH\n3 nights",
+          "color": "red",
+          "pos": "SW"
+        },
+        {
+          "lat": 5.4141,
+          "lon": 100.339,
+          "label": "STOP 2\nPENANG\n5 nights",
+          "color": "red",
+          "pos": "NW"
+        },
+        {
+          "lat": 4.4747,
+          "lon": 101.091,
+          "label": "Kellie's Castle",
+          "color": "purple",
+          "pos": "S"
+        },
+        {
+          "lat": 4.625,
+          "lon": 101.15,
+          "label": "Lost World\nTambun",
+          "color": "green",
+          "pos": "E"
+        },
+        {
+          "lat": 5.4167,
+          "lon": 100.2667,
+          "label": "Penang Hill",
+          "color": "purple",
+          "pos": "W"
+        },
+        {
+          "lat": 5.399,
+          "lon": 100.273,
+          "label": "Kek Lok Si",
+          "color": "orange",
+          "pos": "SW"
+        },
+        {
+          "lat": 5.468,
+          "lon": 100.245,
+          "label": "Batu\nFerringhi",
+          "color": "green",
+          "pos": "NW"
+        },
+        {
+          "lat": 4.4721,
+          "lon": 101.3768,
+          "label": "Cameron\nHighlands\n(day trip)",
+          "color": "darkblue",
+          "pos": "NE"
+        }
+      ]
+    },
+    "city_closeup": {
+      "zoom": 14,
+      "places": [
+        {
+          "lat": 5.4141,
+          "lon": 100.339,
+          "label": "BASE HOTEL\nGeorge Town",
+          "color": "red",
+          "pos": "SE"
+        },
+        {
+          "lat": 5.4146,
+          "lon": 100.337,
+          "label": "Armenian St\nstreet art",
+          "color": "orange",
+          "pos": "SW"
+        },
+        {
+          "lat": 5.4125,
+          "lon": 100.3395,
+          "label": "Chew Jetty",
+          "color": "orange",
+          "pos": "SE"
+        },
+        {
+          "lat": 5.4142,
+          "lon": 100.337,
+          "label": "Khoo Kongsi",
+          "color": "orange",
+          "pos": "NW"
+        },
+        {
+          "lat": 5.419,
+          "lon": 100.3345,
+          "label": "Peranakan\nMansion",
+          "color": "purple",
+          "pos": "NW"
+        },
+        {
+          "lat": 5.421,
+          "lon": 100.335,
+          "label": "Blue Mansion",
+          "color": "purple",
+          "pos": "N"
+        },
+        {
+          "lat": 5.4195,
+          "lon": 100.336,
+          "label": "State Museum",
+          "color": "green",
+          "pos": "NE"
+        },
+        {
+          "lat": 5.4165,
+          "lon": 100.334,
+          "label": "Chulia St\nnight scene",
+          "color": "blue",
+          "pos": "W"
+        },
+        {
+          "lat": 5.415,
+          "lon": 100.328,
+          "label": "New Lane\nhawkers",
+          "color": "orange",
+          "pos": "W"
+        }
+      ]
+    }
+  },
+  "changes_applied": [
+    "Multi-stop intake: 3 nights Ipoh + 5 nights Penang confirmed before authoring",
+    "R1: one hotel base per stop; inter-stop transfer row added",
+    "R2: distance + travel-time columns populated for every transit row",
+    "R3: airport buffer set to 3hr for PEN international departure",
+    "R4: visa checked for both Denmark and Philippines passports",
+    "R6: power plug warning added (Danish Type C/K needs adapter)",
+    "R7: activity pricing converted to pick-ONE-path bundles",
+    "R11: v3 bad-weather plan emitted for NE monsoon",
+    "R13: v2 shifts starts later and drops one sight per day",
+    "Peak-season risk flags added (Christmas pricing, closures, monsoon)"
+  ],
+  "unvalidated": [
+    "Flight prices SIN→IPH / PEN→SIN for 20-28 Dec 2026 (estimate only)",
+    "Hotel rates for Christmas week (estimates; recheck on Booking/Agoda)",
+    "Siam Road Char Koay Teow opening days around Christmas (verify locally)",
+    "ETS Ipoh→Butterworth timetable and fare for 23 Dec 2026",
+    "Penang Hill and Entopia holiday opening hours"
+  ]
+}

@@ -13,6 +13,9 @@ from lib.common import (
     safe_save_xlsx,
     derive_distance_matrix,
     derive_indoor_bank,
+    stops_of,
+    is_multi_stop,
+    route_label,
 )
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
@@ -182,18 +185,26 @@ def build(slug):
     # ===== Sheet 1: Overview =====
     ws = wb.create_sheet('1. Overview')
     ws.sheet_view.showGridLines = False
-    dest = meta.get('destination', 'Trip')
+    stops = stops_of(meta)
+    multi = is_multi_stop(meta)
+    dest = route_label(meta)
+    if multi:
+        base_bits = [f'{s.get("name", "")}: {s.get("base_hotel_area", "")}'.rstrip(': ')
+                     for s in stops]
+        base_label = ' · '.join(b for b in base_bits if b)
+    else:
+        base_label = meta.get('base_hotel_area', '')
     write_section_title(ws, 1, f'{dest} Trip Overview — {meta.get("dates_start", "")} → {meta.get("dates_end", "")}', 4)
     rows = [
         ('Trip dates', f'{meta.get("dates_start","")} → {meta.get("dates_end","")}'),
         ('Nights / Days', f'{meta.get("nights","?")} nights'),
         ('Origin', f'{meta.get("origin","")} — {meta.get("airline","")}'),
-        ('Destination', dest),
+        ('Route' if multi else 'Destination', dest),
         ('Outbound flight', meta.get('outbound_arrive_local', '')),
         ('Return flight', meta.get('return_depart_local', '')),
         ('Passport', meta.get('passport', '')),
         ('Visa', (data.get('visa') or {}).get('rule', 'Verify before travel')),
-        ('Base hotel', meta.get('base_hotel_area', '')),
+        ('Base hotel' if not multi else 'Bases', base_label),
         ('Travelers', f'{meta.get("pax",1)} pax'),
         ('Currency', f'{currency} ~{rate} per 1 SGD'),
         ('Climate', meta.get('climate_summary', '')),
@@ -203,6 +214,30 @@ def build(slug):
         ('Emergency', meta.get('emergency', '')),
     ]
     next_r = write_kv_block(ws, 3, rows, ncols=4)
+
+    # Stop plan block (multi-stop only)
+    if multi:
+        next_r += 1
+        write_section_title(ws, next_r, '🗺️ Stop Plan — where you sleep each night', 4)
+        next_r += 1
+        for j, h in enumerate(['Stop', 'Dates', 'Nights', 'Base hotel'], 1):
+            ws.cell(row=next_r, column=j, value=h)
+        style_header_row(ws, next_r, 4)
+        next_r += 1
+        for i, s in enumerate(stops):
+            dates = ''
+            if s.get('dates_start') and s.get('dates_end'):
+                dates = f'{s["dates_start"]} → {s["dates_end"]}'
+            values = [s.get('name', ''), dates, s.get('nights', ''), s.get('base_hotel_area', '')]
+            for j, v in enumerate(values, 1):
+                cell = ws.cell(row=next_r, column=j, value=v)
+                cell.font = DEFAULT_FONT
+                cell.alignment = CENTER if j == 3 else LEFT
+                cell.border = BORDER
+                if i % 2 == 0:
+                    cell.fill = ALT_FILL
+            ws.row_dimensions[next_r].height = 22
+            next_r += 1
 
     # Risk flags block
     flags = data.get('risk_flags', [])
@@ -279,39 +314,49 @@ def build(slug):
     if hotels:
         ws = wb.create_sheet('7. Accommodation')
         ws.sheet_view.showGridLines = False
-        write_section_title(ws, 1, f'🏨 Accommodation Options — {meta.get("base_hotel_area","")}', 6)
+        acc_ncols = 7 if multi else 6
+        acc_title = (f'🏨 Accommodation Options — {base_label}' if multi
+                     else f'🏨 Accommodation Options — {meta.get("base_hotel_area","")}')
+        write_section_title(ws, 1, acc_title, acc_ncols)
+        acc_headers = (['Hotel', 'Stop', 'Tier', 'Rating', 'SGD/night (low)', 'SGD/night (high)', 'Notes']
+                       if multi else
+                       ['Hotel', 'Tier', 'Rating', 'SGD/night (low)', 'SGD/night (high)', 'Notes'])
         r = 3
-        for j, h in enumerate(['Hotel', 'Tier', 'Rating', 'SGD/night (low)', 'SGD/night (high)', 'Notes'], 1):
+        for j, h in enumerate(acc_headers, 1):
             ws.cell(row=r, column=j, value=h)
-        style_header_row(ws, r, 6)
+        style_header_row(ws, r, acc_ncols)
         r += 1
         for i, h in enumerate(hotels):
-            ws.cell(row=r, column=1, value=h.get('name', ''))
-            ws.cell(row=r, column=2, value=h.get('tier', ''))
-            ws.cell(row=r, column=3, value=h.get('rating', ''))
-            ws.cell(row=r, column=4, value=h.get('sgd_low')).number_format = '"S$"#,##0'
-            ws.cell(row=r, column=5, value=h.get('sgd_high')).number_format = '"S$"#,##0'
-            ws.cell(row=r, column=6, value=h.get('notes', ''))
-            for cc in range(1, 7):
+            vals = [h.get('name', '')]
+            if multi:
+                vals.append(h.get('stop', ''))
+            vals += [h.get('tier', ''), h.get('rating', ''), h.get('sgd_low'), h.get('sgd_high'), h.get('notes', '')]
+            for j, v in enumerate(vals, 1):
+                ws.cell(row=r, column=j, value=v)
+            ws.cell(row=r, column=acc_ncols - 2).number_format = '"S$"#,##0'
+            ws.cell(row=r, column=acc_ncols - 1).number_format = '"S$"#,##0'
+            for cc in range(1, acc_ncols + 1):
                 cell = ws.cell(row=r, column=cc)
                 cell.font = DEFAULT_FONT
-                cell.alignment = WRAP if cc in (1, 6) else CENTER
+                cell.alignment = WRAP if cc in (1, acc_ncols) else CENTER
                 cell.border = BORDER
                 if i % 2 == 0:
                     cell.fill = ALT_FILL
             ws.row_dimensions[r].height = 32
             r += 1
         r += 1
-        ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=6)
+        ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=acc_ncols)
+        default_rec = (f'Recommendation: one hotel per stop across {len(stops)} stops ({dest}). Free Cancellation rate on Agoda/Booking.'
+                       if multi else
+                       f'Recommendation: Single hotel for {meta.get("nights","?")} nights. Free Cancellation rate on Agoda/Booking.')
         rec = ws.cell(row=r, column=1,
-                      value=data.get('accommodation_recommendation',
-                                     f'Recommendation: Single hotel for {meta.get("nights","?")} nights. Free Cancellation rate on Agoda/Booking.'))
+                      value=data.get('accommodation_recommendation', default_rec))
         rec.font = Font(name=ARIAL, italic=True, bold=True, size=10)
         rec.fill = GOOD_FILL
         rec.alignment = WRAP
         rec.border = BORDER
         ws.row_dimensions[r].height = 30
-        set_col_widths(ws, [32, 11, 8, 18, 18, 50])
+        set_col_widths(ws, [32, 14, 11, 8, 18, 18, 50] if multi else [32, 11, 8, 18, 18, 50])
         sheets_emitted.append('4. Accommodation')
 
     # ===== Sheet 5: Food, Spas, Nightlife =====
@@ -498,7 +543,7 @@ def build(slug):
         write_section_title(ws, 1, '💎 Hidden Gems & Anti-Tourist Swaps', 6, fill=PatternFill('solid', start_color='C65911'))
         ws.merge_cells(start_row=2, start_column=1, end_row=2, end_column=6)
         sub = ws.cell(row=2, column=1,
-                      value=f'All vetted as light-traffic vs the standard tourist circuit. Distance from {meta.get("base_hotel_area","base hotel")}.')
+                      value=f'All vetted as light-traffic vs the standard tourist circuit. Distance from your stop base hotel.')
         sub.font = Font(name=ARIAL, italic=True, size=10)
         sub.alignment = LEFT
         r = 4

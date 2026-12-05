@@ -4,12 +4,21 @@
 
 See [`intake.md`](intake.md) for full rules.
 
-Before any other phase, verify THREE required inputs:
-1. **Destination** — country / city / area
-2. **Dates + duration** — start date OR window AND nights/days
-3. **Traveler nationality** — passport country (always ask, never assume)
+Before any other phase, verify FOUR required inputs:
+1. **Destination** — country / city / area / route
+2. **Stop plan** — how many different places to go and stay in, in travel order,
+   with nights per stop. **Always ask, even if the destination was given.**
+3. **Dates + duration** — start date OR window AND nights/days. Nights across
+   stops must sum to the total.
+4. **Traveler nationality** — passport country (always ask, never assume)
 
 If any missing → call AskUserQuestion → wait. Do NOT proceed to Phase 1.
+
+A destination that names two places ("Ipoh and Penang") does **not** answer the
+stop question — it may be one base with day trips or two bases. Ask.
+
+For multi-stop trips, `metadata.stops[]` is the ordered source of truth; each
+stop carries its own dates, nights, and `base_hotel_area`.
 
 If user provided a source doc, parse it AFTER intake completion (the doc may already supply some of the three — but always verify nationality explicitly).
 
@@ -35,10 +44,10 @@ If the validator prints errors, patch `data.json` and re-run the same stage. Ite
 
 Stages:
 
-1. **`01_metadata_visa.md`** — `metadata{}` + `visa{}` (passport-specific, sourced)
-2. **`02_places.md`** — `places[]` 15-25 entries; runner auto-geocodes (Nominatim, cached) + probes Wikipedia for each `wiki_title`
-3. **`03_hotels_pricing_budget.md`** — `hotels[]`, `activity_pricing[]`, `budget{}`
-4. **`04_v1_itinerary.md`** — `itinerary.v1_standard` with full per-row time/km/min/cost
+1. **`01_metadata_visa.md`** — `metadata{}` (including `stops[]` for multi-stop) + `visa{}` (passport-specific, sourced)
+2. **`02_places.md`** — `places[]` 15-25 entries, each tagged with its `stop`; runner auto-geocodes (Nominatim, cached) + probes Wikipedia for each `wiki_title`
+3. **`03_hotels_pricing_budget.md`** — `hotels[]` grouped per stop, `activity_pricing[]`, `budget{}`
+4. **`04_v1_itinerary.md`** — `itinerary.v1_standard` with full per-row time/km/min/cost and a transfer row between stops
 5. **`05_v2_v3_derive.md`** — `itinerary.v2_relaxed` + `itinerary.v3_weather` derived from v1
 6. **`06_ancillary.md`** — `risk_flags`, `booking_timeline`, `practical_info`, `checklist`, `hidden_gems_categorized`, `v1_v2_compare`, `weather_plan_b`, `maps`, etc. Stage runner auto-derives `distance_matrix` + `weather_plan_b.indoor_bank`. Full strict schema enforced.
 

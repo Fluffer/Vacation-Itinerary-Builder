@@ -10,6 +10,7 @@ Fill `hotels[]`, `activity_pricing[]`, and `budget{}` in `trips/<slug>/data.json
 
 ## Schema fields to fill
 - `hotels[].name`
+- `hotels[].stop` (multi-stop only — must match a `metadata.stops[].name`)
 - `hotels[].tier` — enum: `Budget`, `Mid`, `Luxury`, `Resort`
 - `hotels[].rating` — string, e.g. `"4.0★"`
 - `hotels[].sgd_low` — integer
@@ -30,6 +31,11 @@ Fill `hotels[]`, `activity_pricing[]`, and `budget{}` in `trips/<slug>/data.json
 - `budget.flight_sgd_high` — integer
 - `budget.hotel_sgd_low` — integer (lowest nightly rate across hotels[])
 - `budget.hotel_sgd_high` — integer (highest nightly rate across hotels[])
+- **Multi-stop:** every `hotels[]` entry carries `stop`; provide 3–4 options
+  **per stop** at different tiers, each in that stop's `base_hotel_area`.
+  `budget.hotel_sgd_low/high` cover the whole route (sum or nightly envelope,
+  state the basis in `notes`). Add an `activity_pricing` category for the
+  inter-stop transfer (train / bus / private car).
 
 ## Quality bar
 - Hotels cover tiers: at minimum 1 Budget, 1 Mid, 1 Luxury or Resort (4-7 entries total). SGD ranges must be realistic for destination + season — no `300-400 SGD/night` in a budget-destination, no `40-50 SGD/night` in Tokyo Ginza.

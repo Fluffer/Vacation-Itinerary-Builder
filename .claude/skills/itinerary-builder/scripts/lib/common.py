@@ -64,6 +64,51 @@ def log_unvalidated(slug, fact, reason):
     with open(path, 'a', encoding='utf-8') as f:
         f.write(f'- **{fact}** — {reason}\n')
 
+def stops_of(meta):
+    """Return the ordered overnight-stop list.
+
+    Multi-stop trips declare `metadata.stops[]`. Single-stop data.json (the
+    legacy shape) has no stops array, so synthesise one from the flat metadata
+    fields. Every renderer can therefore treat both shapes uniformly.
+    """
+    stops = meta.get('stops') or []
+    if stops:
+        return stops
+    return [{
+        'name': meta.get('destination', ''),
+        'country': meta.get('country', ''),
+        'dates_start': meta.get('dates_start'),
+        'dates_end': meta.get('dates_end'),
+        'nights': meta.get('nights'),
+        'base_hotel_area': meta.get('base_hotel_area', ''),
+    }]
+
+
+def is_multi_stop(meta):
+    return len(stops_of(meta)) > 1
+
+
+def route_label(meta, sep=' → '):
+    """Human route label: 'Ipoh → Penang' for multi-stop, else destination."""
+    names = [str(s.get('name', '')).strip() for s in stops_of(meta)]
+    names = [n for n in names if n]
+    return sep.join(names) if names else meta.get('destination', 'Trip')
+
+
+def base_for_place(meta, place):
+    """Base hotel area a place should be measured from.
+
+    Matches `places[].stop` against `metadata.stops[].name`; falls back to the
+    flat `base_hotel_area` so single-stop data keeps working.
+    """
+    stop_name = (place.get('stop') or '').strip()
+    if stop_name:
+        for s in stops_of(meta):
+            if str(s.get('name', '')).strip().casefold() == stop_name.casefold():
+                return s.get('base_hotel_area') or s.get('name') or 'Base hotel'
+    return place.get('base_hotel_area') or meta.get('base_hotel_area') or 'Base hotel'
+
+
 def derive_distance_matrix(data):
     """Augment distance_matrix with base→place rows derived from places[].
 
@@ -71,8 +116,9 @@ def derive_distance_matrix(data):
     build_workbook so both agree on the derived rows. De-duplication is exact
     (case-insensitive) — a substring match wrongly collapsed distinct places
     (e.g. "Beach" vs "My Khe Beach") and broke on empty `to` values.
+    For multi-stop trips each row is measured from that place's own stop base.
     """
-    base = data.get('metadata', {}).get('base_hotel_area', 'Base hotel')
+    meta = data.get('metadata', {})
     dm = list(data.get('distance_matrix', []))
     existing_to = {(row.get('to') or '').strip().casefold() for row in dm}
     for p in data.get('places', []):
@@ -82,7 +128,7 @@ def derive_distance_matrix(data):
         if name.casefold() in existing_to:
             continue
         dm.append({
-            'from': base,
+            'from': base_for_place(meta, p),
             'to': name,
             'km': p['distance_km_from_base'],
             'min': p.get('travel_min_from_base', 0),

@@ -9,7 +9,8 @@ Stages 1-3 complete; `places[]` populated.
 Populate `itinerary.v1_standard` — one array entry per day, each containing a `day_label` and a `rows[]` array. Active hours per day are capped at 14 (first activity start to last activity end). This is the "packed first-time-visitor" track; v2 (relaxed) and v3 (weather fallback) are derived from this in stage 5. Every place referenced by name must also carry a `place_key` matching a `places[].key` entry. Arrival day and departure day include airport buffer rows matching airline recommendation (typically 2hr domestic, 3hr international).
 
 ## Schema fields to fill
-- `itinerary.v1_standard[].day_label` (e.g. `"Day 1 — Arrival"`)
+- `itinerary.v1_standard[].day_label` (e.g. `"Day 1 — Arrival"`, or `"Day 3 — Ipoh → Penang"` on a transfer day)
+- `itinerary.v1_standard[].stop` (multi-stop only — the stop the day is spent in; omit/blank on transfer days)
 - `itinerary.v1_standard[].rows[].time` (HH:MM 24h, or alpha-led label such as `"Sunrise"` / `"All day"`)
 - `itinerary.v1_standard[].rows[].activity` (sentence)
 - `itinerary.v1_standard[].rows[].route` (e.g. `"NAIA → Makati"`, or null for non-transit rows)
@@ -29,6 +30,11 @@ Populate `itinerary.v1_standard` — one array entry per day, each containing a 
 - Day 1 (arrival) and last day (departure) include airport buffer rows matching airline recommendation — typically 2hr domestic, 3hr international.
 - Active-hour budget: total per day from first activity start to last activity end is 14 hours maximum.
 - `route` and `notes` are strings — use `""` for empty, never `null`. (Schema enforces.)
+- **Multi-stop:** the itinerary is segmented by stop. On the transfer day, add a
+  `route` row with real km / minutes / fare (e.g. `Ipoh → Penang` ~160 km, 130
+  min, ETS train or private car), a "check out / check in" pair, and set that
+  day's `day_label` to show the movement. Each day's `stop` names the base for
+  that night. Keep the 14-active-hour cap even on transfer days.
 - See [`references/variant_transforms.md`](../variant_transforms.md) for v1 rules (this is the headline-packed track).
 
 ## Reference snippet

@@ -11,7 +11,9 @@ import os
 import argparse
 import urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib.common import load_data, out_docx, img_dir
+from lib.common import (
+    load_data, out_docx, img_dir, stops_of, is_multi_stop, route_label,
+)
 from docx import Document
 from docx.shared import Inches, Pt, RGBColor, Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
@@ -53,6 +55,9 @@ def build(slug):
     data = load_data(slug)
     meta = data.get('metadata', {})
     folder = img_dir(slug)
+    stops = stops_of(meta)
+    multi = is_multi_stop(meta)
+    route = route_label(meta)
 
     doc = Document()
     s = doc.styles['Normal']
@@ -105,14 +110,15 @@ def build(slug):
             r.font.size = Pt(10)
         add_hyperlink(para, url, label)
 
-    def gmaps(name):
+    def gmaps(name, stop=None):
+        where = stop or meta.get('destination', '')
         return 'https://www.google.com/maps/search/' + urllib.parse.quote(
-            f'{name}, {meta.get("destination","")}')
+            f'{name}, {where}')
 
     # ===== Title =====
     title = doc.add_paragraph()
     title.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    tr = title.add_run(f'{meta.get("destination","Trip")} Trip Guide')
+    tr = title.add_run(f'{route} Trip Guide')
     tr.font.name='Arial'
     tr.font.size=Pt(36)
     tr.font.bold=True
@@ -120,7 +126,7 @@ def build(slug):
     sub = doc.add_paragraph()
     sub.alignment = WD_ALIGN_PARAGRAPH.CENTER
     sr = sub.add_run(f'{meta.get("dates_start","")} – {meta.get("dates_end","")} · '
-                     f'{meta.get("nights","?")} nights · {meta.get("origin","")} → {meta.get("destination","")}')
+                     f'{meta.get("nights","?")} nights · {meta.get("origin","")} → {route}')
     sr.font.name='Arial'
     sr.font.size=Pt(16)
     sr.font.color.rgb=RGBColor.from_string('2E75B6')
@@ -137,15 +143,30 @@ def build(slug):
       'photo, official link, and Google Maps pin.', italic=True)
     doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
 
+    # ===== Stop Plan (multi-stop) =====
+    if multi:
+        h('🗺️ Stop Plan — where you sleep each night')
+        for i, s in enumerate(stops, 1):
+            dates = ''
+            if s.get('dates_start') and s.get('dates_end'):
+                dates = f'{s["dates_start"]} → {s["dates_end"]} · '
+            nights = s.get('nights', '?')
+            base = s.get('base_hotel_area', '')
+            h(f'Stop {i}: {s.get("name", "")}', level=2)
+            p(f'{dates}{nights} nights · Base: {base}' if base else f'{dates}{nights} nights', size=10)
+            if s.get('notes'):
+                p(s['notes'], size=10)
+        doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+
     # ===== Maps =====
     if os.path.exists(os.path.join(folder, 'map_regional.jpg')):
         h('🗺️ Regional Overview Map')
         add_pic('map_regional.jpg', width_in=6.8,
-                caption='Regional map — base hotel + day-trip targets · OpenStreetMap data')
+                caption='Regional map — stops, base hotels + day-trip targets · OpenStreetMap data')
     if os.path.exists(os.path.join(folder, 'map_city.jpg')):
         h('🗺️ City Close-up', level=2)
         add_pic('map_city.jpg', width_in=6.8,
-                caption=f'{meta.get("destination","")} city close-up — local sights')
+                caption=f'{route} city close-up — local sights')
     doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
 
     # ===== Iconic Sights =====
@@ -160,7 +181,7 @@ def build(slug):
                 p(place['description'])
             for link in place.get('links', []):
                 link_para(link['label'], link['url'], prefix='• ')
-            link_para('Google Maps', gmaps(place['name']), prefix='Map: ')
+            link_para('Google Maps', gmaps(place['name'], place.get('stop')), prefix='Map: ')
 
     # ===== Hidden Gems =====
     gems = [pl for pl in data.get('places', []) if pl.get('category') == 'hidden_gem']
@@ -213,8 +234,15 @@ def build(slug):
     if hotels:
         doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
         h('🏨 Accommodation Picks')
+        last_stop = None
         for hotel in hotels:
-            h(f'{hotel["name"]} — {hotel.get("tier","")} · S${hotel.get("sgd_low","?")}–{hotel.get("sgd_high","?")}/night', level=3)
+            if multi:
+                stop = hotel.get('stop', '')
+                if stop and stop != last_stop:
+                    h(stop, level=2)
+                    last_stop = stop
+            stop_tag = f'{hotel.get("stop","")} · ' if multi and hotel.get('stop') else ''
+            h(f'{hotel["name"]} — {stop_tag}{hotel.get("tier","")} · S${hotel.get("sgd_low","?")}–{hotel.get("sgd_high","?")}/night', level=3)
             if hotel.get('notes'):
                 p(hotel['notes'], size=10)
             for link in hotel.get('links', []):

@@ -11,7 +11,7 @@ import os
 import math
 import argparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib.common import load_data, img_dir
+from lib.common import load_data, img_dir, stops_of, is_multi_stop, route_label
 from staticmap import StaticMap, CircleMarker, Line
 from PIL import Image, ImageDraw, ImageFont
 
@@ -119,10 +119,28 @@ def main():
     data = load_data(args.slug)
     maps = data.get('maps', {})
     folder = img_dir(args.slug)
-    dest = data.get('metadata', {}).get('destination', args.slug)
+    meta = data.get('metadata', {})
+    dest = route_label(meta) if is_multi_stop(meta) else meta.get('destination', args.slug)
 
     if 'regional' in maps and maps['regional'].get('places'):
         cfg = maps['regional']
+        # Multi-stop trips: make sure every overnight stop is pinned on the
+        # regional map, even if the authored map config omitted it.
+        if is_multi_stop(meta):
+            existing = {(round(p['lat'], 3), round(p['lon'], 3)) for p in cfg['places']}
+            pos_cycle = ['N', 'S', 'E', 'W', 'NE', 'SW']
+            for i, s in enumerate(stops_of(meta)):
+                if s.get('lat') is None or s.get('lon') is None:
+                    continue
+                key = (round(s['lat'], 3), round(s['lon'], 3))
+                if key in existing:
+                    continue
+                cfg['places'].append({
+                    'lat': s['lat'], 'lon': s['lon'],
+                    'label': f'STOP {i+1}\n{s.get("name","")}',
+                    'color': 'red', 'pos': pos_cycle[i % len(pos_cycle)],
+                })
+                existing.add(key)
         render_map(cfg['places'],
                    os.path.join(folder, 'map_regional.jpg'),
                    f'Regional Map — {dest} & Surroundings',

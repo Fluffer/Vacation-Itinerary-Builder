@@ -2,13 +2,24 @@
 
 Rules applied to the parsed source doc before emitting v1. Each rule has a trigger + transform.
 
-## R1. Single hotel base (trips ≤ 7 days)
+## R1. One hotel base per stop
 
-**Trigger:** Trip duration ≤ 7 days AND destination has good intra-city transport.
+**Trigger:** Always.
 
-**Transform:** Recommend one anchor hotel area; flag in Overview sheet. Avoid 1-night Hoi An / Phuket-island / inner-city splits which eat half a day to luggage-shuffle.
+**Transform:** Each overnight stop gets exactly one `base_hotel_area` and one
+recommended hotel cluster. For a single-stop trip ≤ 7 days, recommend one anchor
+hotel and flag it in the Overview sheet — avoid 1-night Hoi An / Phuket-island /
+inner-city splits which eat half a day to luggage-shuffle.
 
-Exceptions: trips ≥ 7 days, multi-island, multi-city itineraries explicit in source.
+For a multi-stop trip (`metadata.stops[]`):
+- One base per stop in travel order, each in the stop's `base_hotel_area`.
+- Add an inter-stop transfer row to the itinerary with km / min / fare.
+- Never split a single stop across two hotels unless the user explicitly asks.
+- Avoid 1-night stops unless the user asked for them — flag the luggage-shuffle
+  cost as a risk.
+
+Exceptions: trips ≥ 7 days may use two bases within one large metro if the
+source or user says so.
 
 ## R2. Distance + travel-time columns
 

@@ -15,6 +15,7 @@ Populate the `places[]` array with 15-25 entries covering all required categorie
 - `places[].name` (display name, native script acceptable with romanisation)
 - `places[].category` (enum: `iconic`, `hidden_gem`, `food`, `spa`, `nightlife`, `hotel`, `indoor_backup`)
 - `places[].area` (neighbourhood or district name)
+- `places[].stop` (multi-stop only — must match a `metadata.stops[].name`; drives per-stop distance baselines)
 - `places[].wiki_title` (underscored Wikipedia article title, e.g. `Dragon_Bridge_(Da_Nang)`)
 - `places[].alt_search_query` (free-form search string for venues without a Wikipedia article)
 - `places[].description` (1-3 sentences; concrete details, no ad-copy)
@@ -36,6 +37,10 @@ Populate the `places[]` array with 15-25 entries covering all required categorie
 - For every Wikipedia miss, set `alt_search_query` to a free-form Google search string the image fetcher can use (venue name + city + type).
 - `links[]` includes at minimum a Google Maps entry plus one review or official site where available.
 - `indoor: true` is required on any venue that functions as a shelter from rain or extreme heat. This auto-derives into `weather_plan_b.indoor_bank` at stage 6.
+- **Multi-stop:** every place must carry `stop` matching a stop name, and each
+  stop must get at least 5 places (iconic, food, hidden gem). `distance_km_from_base`
+  and `travel_min_from_base` are measured from that stop's `base_hotel_area`, not
+  the first city.
 
 ## Reference snippets
 

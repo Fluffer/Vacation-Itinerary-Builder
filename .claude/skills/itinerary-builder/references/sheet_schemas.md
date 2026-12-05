@@ -43,9 +43,16 @@ are display-only). Emitted order follows `build_workbook.py`'s `desired_order`.
 ## Sheet 1 — Overview
 
 Key-value layout, merged columns 2–4. Sections:
-1. Trip metadata block (dates, origin, destination, passport, visa, base hotel, currency, climate, power, emergency)
-2. Risk Flags & Mitigations (10 items, yellow-fill labels)
-3. Variant pointer note (purple band — directs to the v1 / v2 / v3 sheets)
+1. Trip metadata block (dates, origin, route/destination, passport, visa, base hotel(s), currency, climate, power, emergency)
+2. **Stop Plan** (multi-stop only) — Stop | Dates | Nights | Base hotel table
+3. Risk Flags & Mitigations (10 items, yellow-fill labels)
+4. Variant pointer note (purple band — directs to the v1 / v2 / v3 sheets)
+
+## Sheet — Accommodation
+
+6 columns for a single-stop trip: Hotel | Tier | Rating | SGD/night (low) |
+SGD/night (high) | Notes. Multi-stop adds a **Stop** column (7 total) and groups
+the hotel options by stop.
 
 ## Sheet 2 — Booking Timeline
 

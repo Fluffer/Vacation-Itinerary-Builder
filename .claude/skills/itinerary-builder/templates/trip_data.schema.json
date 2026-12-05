@@ -14,7 +14,27 @@
         "dates_end": {"type": "string", "format": "date"},
         "nights": {"type": "integer"},
         "origin": {"type": "string", "description": "Departure city / airport"},
-        "destination": {"type": "string"},
+        "destination": {"type": "string", "description": "Display label. For multi-stop trips use the route, e.g. 'Ipoh → Penang'"},
+        "country": {"type": "string", "description": "Primary country for the trip"},
+        "stops": {
+          "type": "array",
+          "description": "Ordered overnight stops. Omit for a single-stop trip (flat metadata is used), or list every place the traveler sleeps in. Nights must sum to metadata.nights.",
+          "items": {
+            "type": "object",
+            "required": ["name", "nights"],
+            "properties": {
+              "name": {"type": "string", "description": "City / area, e.g. 'Ipoh'"},
+              "country": {"type": "string"},
+              "dates_start": {"type": "string", "format": "date"},
+              "dates_end": {"type": "string", "format": "date"},
+              "nights": {"type": "integer", "minimum": 1},
+              "base_hotel_area": {"type": "string", "description": "Neighbourhood to base in for this stop"},
+              "lat": {"type": "number"},
+              "lon": {"type": "number"},
+              "notes": {"type": "string", "description": "Why this stop + what it covers"}
+            }
+          }
+        },
         "airline": {"type": "string"},
         "outbound_arrive_local": {"type": "string"},
         "return_depart_local": {"type": "string"},
@@ -63,6 +83,7 @@
           "name": {"type": "string"},
           "category": {"type": "string", "enum": ["iconic", "hidden_gem", "food", "spa", "nightlife", "hotel", "indoor_backup"]},
           "area": {"type": "string"},
+          "stop": {"type": "string", "description": "For multi-stop trips: metadata.stops[].name this place belongs to. Drives per-stop distance baselines."},
           "wiki_title": {"type": "string"},
           "alt_search_query": {"type": "string"},
           "image_path": {"type": "string"},
@@ -256,6 +277,7 @@
         "required": ["day_label", "rows"],
         "properties": {
           "day_label": {"type": "string"},
+          "stop": {"type": "string", "description": "For multi-stop trips: metadata.stops[].name this day is spent in (blank for transfer days)."},
           "rows": {
             "type": "array",
             "items": {
@@ -282,6 +304,7 @@
       "required": ["name", "tier"],
       "properties": {
         "name": {"type": "string"},
+        "stop": {"type": "string", "description": "For multi-stop trips: metadata.stops[].name this hotel serves."},
         "tier": {"type": "string", "enum": ["Budget", "Mid", "Luxury", "Resort"]},
         "rating": {"type": "string"},
         "sgd_low": {"type": "integer"},

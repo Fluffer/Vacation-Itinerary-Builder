@@ -1,6 +1,6 @@
 ---
 name: itinerary-builder
-description: Plan a trip end-to-end: a multi-sheet Excel workbook (v1 packed / v2 relaxed / v3 bad-weather itineraries, pricing, budget) plus an illustrated Word guide with photos and maps. Use when asked to plan, build, enhance, or structure a trip — e.g. "plan a trip to X", "build an itinerary for X", "itinerary with a bad-weather plan", "5 days in [place]". Claude authors trips/<slug>/data.json from destination + dates + nationality; the Python pipeline renders the deliverables.
+description: Plan a trip end-to-end: a multi-sheet Excel workbook (v1 packed / v2 relaxed / v3 bad-weather itineraries, pricing, budget) plus an illustrated Word guide with photos and maps. Use when asked to plan, build, enhance, or structure a trip — e.g. "plan a trip to X", "build an itinerary for X", "itinerary with a bad-weather plan", "5 days in [place]", "Ipoh and Penang". ALWAYS start with a short clarifying pass — above all, ask how many different places they want to go and stay in and how many nights in each — before authoring trips/<slug>/data.json; then the Python pipeline renders the deliverables.
 ---
 
 # Itinerary Builder
@@ -17,18 +17,46 @@ Any request to plan, build, enhance, or structure a trip. Examples:
 - "Enhance this draft trip plan: [docx]"
 - "Make a 3-level itinerary for Lisbon"
 - "Trip package for Hanoi, late October, with bad-weather alternatives"
+- "Go to Ipoh and Penang" → ask how many bases + nights per base first
 
 **Important — set expectations:** With no source doc, Claude composes data.json by hand (training + Web). This takes 5–15 min of focused authoring before the Python pipeline renders the workbook + doc. Tell the user up-front. If they want sub-minute turn-around, ask them to supply a draft doc first.
 
+## Always start with a clarifying pass
+
+**Never jump straight to building.** Even when the user already gave a
+destination, dates, and passport, run the intake gate first. At minimum ask:
+
+1. **How many different places do you want to go and stay in?** (1, 2, 3, 4+)
+2. If 2+: **which places, in travel order, and how many nights in each?**
+3. Anything the user specifically wants to see or skip (optional, one question).
+4. Budget level (optional, one question).
+
+The stop-count question is **mandatory and not inferable** — "Ipoh and Penang"
+may mean two bases or one base with a day trip. Never assume. Nights across
+stops must sum to the total trip nights.
+
 ## Required inputs — MUST ASK if missing
 
-Three inputs minimum: **destination**, **dates + duration**, **traveler nationality**
-(always ask — it drives visa rules; never assume). If any is missing or ambiguous,
-call AskUserQuestion before doing any work. Optional: origin/airline, pax count,
-source doc, pace preference.
+Four inputs minimum: **destination**, **stop plan** (how many places + nights
+each), **dates + duration**, **traveler nationality** (always ask — it drives
+visa rules; never assume). If any is missing or ambiguous, call
+AskUserQuestion before doing any work. Optional: origin/airline, pax count,
+budget level, must-see/must-avoid, source doc.
 
-See [`references/intake.md`](references/intake.md) for the per-field rules and the
-AskUserQuestion template.
+See [`references/intake.md`](references/intake.md) for the per-field rules and
+the two-round AskUserQuestion template.
+
+## Multi-stop trips
+
+A trip can have one base or several overnight bases (e.g. Ipoh → Penang).
+Represent this in `metadata.stops[]` — ordered, each with `name`, `nights`,
+`dates_start/end`, `base_hotel_area`, and `lat`/`lon`. `metadata.destination`
+holds the display route (`Ipoh → Penang`). Each `places[]` and `hotels[]` entry
+carries a `stop` field matching a stop name, and itinerary rows are segmented by
+stop. The workbook gets a Stop Plan block + per-stop accommodation grouping, the
+Word guide gets a Stop Plan section, and the regional map pins every stop.
+Single-stop trips omit `stops[]` and keep the flat `base_hotel_area`; every
+renderer synthesises a one-entry stop list so old `data.json` still works.
 
 ## Three-level variant guarantee
 
@@ -52,7 +80,7 @@ where you run the scripts, so the skill stays portable across projects.
 
 Detailed step-by-step in [`references/workflow.md`](references/workflow.md). Summary:
 
-0. **INTAKE GATE** — verify destination + dates/duration + nationality. If ANY missing, call AskUserQuestion. Do not proceed until all three are captured. See [`references/intake.md`](references/intake.md).
+0. **INTAKE GATE** — verify destination + stop plan + dates/duration + nationality. **Always ask how many different places they want to go and stay in, and the nights in each** — even if the rest is supplied. If ANY missing, call AskUserQuestion. Do not proceed until all four are captured and the stop split is confirmed. See [`references/intake.md`](references/intake.md).
 1. **Author data.json** at `trips/<slug>/data.json` conforming to [`templates/trip_data.schema.json`](templates/trip_data.schema.json). Two paths:
    - **Parse a source doc** (user-supplied .docx draft) — extract places, times, prices.
    - **Compose via staged synthesizer** — when no source doc, Claude uses the staged synth_prompts at `references/synth_prompts/0N_*.md`. Six stages: metadata+visa → places → hotels+pricing+budget → v1 itinerary → v2+v3 derive → ancillary. After each stage write data.json and run `python <SKILL_DIR>/scripts/synthesize.py --slug <slug> --stage N` to validate. Validator output guides revisions. `--stage final` runs the strict schema check and writes the fact-validate checklist. See [`references/workflow.md`](references/workflow.md) Phase 1 and [`references/learnings.md`](references/learnings.md).
@@ -141,4 +169,6 @@ python "$SKILL/scripts/run_all.py" --slug bali-2026 --downloads-copy
 
 ## Example
 
-Da Nang trip (Aug 14–18 2026) was used to develop this skill. Real output preserved at `trips/da-nang/` as a reference implementation.
+Da Nang trip (Aug 14–18 2026) was used to develop this skill. Real output preserved at `trips/da-nang/` as the single-base reference implementation.
+
+Ipoh → Penang (20–28 Dec 2026, 3 nights Ipoh + 5 nights Penang) is the multi-stop reference at `trips/ipoh-penang-2026/`. It shows `metadata.stops[]`, per-stop hotels, the transfer day, and the Stop Plan block in both deliverables.

@@ -14,8 +14,9 @@ itinerary-builder/                        ← project root (this folder)
 │           ├── scripts/                  (Python pipeline)
 │           └── templates/                (data contract)
 ├── trips/                                ← workspace (per-trip outputs)
-│   ├── da-nang/                          (reference example)
-│   └── manila/                           (built 28 May 2026)
+│   ├── da-nang/                          (reference example, single base)
+│   ├── manila/                           (built 28 May 2026)
+│   └── ipoh-penang-2026/                 (multi-stop example: 3 nights Ipoh + 5 nights Penang)
 ├── Da_Nang_Booking_Strategy_v4.xlsx      ← golden reference output
 └── README.md
 ```
@@ -26,7 +27,22 @@ Open this folder as the project in Claude Code. Skills under `.claude/skills/` a
 
 > "Plan a trip to Tokyo, Aug 14-18 2026, PH passport."
 
-Claude invokes `itinerary-builder` automatically.
+Claude invokes `itinerary-builder` automatically. It **always asks first** —
+including the mandatory stop question:
+
+> "How many different places do you want to go and stay in?"
+
+That is how "Ipoh and Penang" becomes either two bases or one base with day
+trips. Never inferred.
+
+### Multi-stop trips
+
+For 2+ overnight bases, `metadata.stops[]` holds the ordered list (name, dates,
+nights, `base_hotel_area`, lat/lon). `metadata.destination` becomes the route
+(`Ipoh → Penang`). Places and hotels carry a `stop` tag, the itinerary is
+segmented by stop with an inter-stop transfer row, and the workbook, Word guide
+and regional map all show the stop plan. Single-stop trips keep the old flat
+shape and are treated as a one-entry stop list.
 
 ## How to install the skill in another project
 
